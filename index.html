@@ -8,13 +8,13 @@
 <meta name="theme-color" content="#5E0D18">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Hajj 2027 avec Zawa Travel">
-<meta property="og:description" content="Offre spéciale à 5.350.000 FCFA et Pack amélioré à 7.250.000 FCFA. Inscriptions ouvertes.">
-<meta property="og:image" content="img/kaaba-place.jpg">
+<meta property="og:description" content="Formule Essentielle à 5.350.000 FCFA et Formule Améliorée à 7.250.000 FCFA. Inscriptions ouvertes.">
+<meta property="og:image" content="img/hero-couple.jpg">
 <meta property="og:locale" content="fr_SN">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Nunito+Sans:opsz,wght@6..12,400;6..12,500;6..12,600;6..12,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,500;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add("js")</script>
 <script type="application/ld+json">
 {
@@ -30,482 +30,351 @@
 </script>
 <style>
 :root{
-  --wine:#5E0D18;
-  --wine-2:#7A1423;
-  --orange:#F58220;
-  --orange-d:#D96A0C;
+  --wine:#5A0F1E;
+  --wine-2:#7A1830;
+  --wine-d:#3F0914;
   --gold:#C8A24A;
   --gold-l:#E8D29A;
-  --cream:#FBF4E8;
-  --sand:#F1E5CF;
-  --ink:#1B2B2A;
-  --muted:#5C6664;
-  --white:#fff;
-  --radius:18px;
-  --shadow:0 18px 40px -22px rgba(60,10,20,.45);
+  --gold-g:linear-gradient(135deg,#F1DC9E 0%,#D9B35A 55%,#C39A3E 100%);
+  --orange:#F58220;
+  --cream:#FBF6EC;
+  --line:#EDE3D1;
+  --ink:#1F2A2A;
+  --muted:#5F6968;
+  --radius:20px;
   --serif:"Cormorant Garamond","Playfair Display",Georgia,"Times New Roman",serif;
+  --sans:"Nunito Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   --arabic:"Amiri","Traditional Arabic",serif;
-  /* Motif géométrique : étoile à huit branches (khatam) */
   --tile:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80' fill='none' stroke='%23C8A24A' stroke-width='1.2'%3E%3Cpolygon points='20,20 60,20 60,60 20,60'/%3E%3Cpolygon points='40,11.7 68.3,40 40,68.3 11.7,40'/%3E%3Ccircle cx='40' cy='40' r='7'/%3E%3Cpath d='M0 0l8 8M80 0l-8 8M0 80l8-8M80 80l-8-8'/%3E%3C/svg%3E");
   --orn:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none' stroke='%23C8A24A' stroke-width='1.8'%3E%3Cpolygon points='8,8 32,8 32,32 8,32'/%3E%3Cpolygon points='20,1.5 38.5,20 20,38.5 1.5,20'/%3E%3Ccircle cx='20' cy='20' r='4' fill='%23C8A24A'/%3E%3C/svg%3E");
-  --sans:"Nunito Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{font-family:var(--sans);font-size:17px;line-height:1.6;color:var(--ink);background:var(--cream);-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
+html{scroll-behavior:smooth;scroll-padding-top:84px;overflow-x:clip}
+body{font-family:var(--sans);font-size:17px;line-height:1.6;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,video{max-width:100%;display:block}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:6px}
-.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
 .skip{position:absolute;left:-999px;top:8px;background:var(--wine);color:#fff;padding:10px 16px;border-radius:8px;z-index:100}
-.skip:focus{left:12px}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-
-/* Typographie */
-h1,h2,h3{font-family:var(--serif);line-height:1.08;color:var(--wine);letter-spacing:-.01em}
-h2{font-size:clamp(2rem,4.4vw,3.2rem);font-weight:700;max-width:18ch}
-h3{font-size:1.35rem;font-weight:700}
-.lead{font-size:1.15rem;color:var(--muted);max-width:56ch}
-.section{padding:clamp(64px,9vw,112px) 0}
+.skip:focus{left:8px}
+.ic{width:1.25em;height:1.25em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+h1,h2,h3,.serif{text-wrap:balance;font-family:var(--serif);font-weight:700;line-height:1.05;letter-spacing:0;color:var(--wine)}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 
 /* Boutons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font:600 1rem var(--sans);text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background .2s,color .2s,transform .2s,border-color .2s}
-.btn-primary{background:var(--orange);color:#3A0710}
-.btn-primary:hover{background:var(--orange-d);color:#fff}
-.btn-ghost{border-color:var(--wine);color:var(--wine);background:transparent}
-.btn-ghost:hover{background:var(--wine);color:#fff}
-.btn-light{border-color:var(--gold-l);color:#fff}
-.btn-light:hover{background:#fff;color:var(--wine)}
-.btn:active{transform:translateY(1px)}
-.btn svg{width:20px;height:20px}
-.ic{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 28px;border-radius:999px;border:2px solid transparent;font:700 1rem/1.25 var(--sans);text-align:center;text-decoration:none;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-wine{background:var(--wine);color:#fff;box-shadow:0 10px 22px -12px rgba(90,15,30,.7)}
+.btn-wine:hover{background:var(--wine-2)}
+.btn-gold{background:var(--gold-g);color:var(--wine-d);box-shadow:0 12px 26px -12px rgba(200,162,74,.9)}
+.btn-line{border-color:rgba(255,255,255,.55);color:#fff;background:rgba(255,255,255,.06)}
+.btn-line:hover{background:rgba(255,255,255,.16)}
+.btn-line-wine{border-color:var(--wine);color:var(--wine);background:#fff}
+.btn-line-wine:hover{background:var(--wine);color:#fff}
+.btn-primary{background:var(--wine);color:#fff}
+.btn-primary:hover{background:var(--wine-2)}
+.btn[disabled]{opacity:.7;cursor:wait}
+.nowrap{white-space:nowrap}
 
 /* En-tête */
-.top{position:sticky;top:0;z-index:50;background:rgba(251,244,232,.94);backdrop-filter:blur(10px);border-bottom:1px solid rgba(94,13,24,.1)}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
-.brand img{height:54px;width:auto}
-.nav{display:flex;align-items:center;gap:30px}
-.nav a{text-decoration:none;font-weight:500;color:var(--ink)}
-.nav a:not(.btn):hover{color:var(--wine-2);text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
-.nav .btn{min-height:44px;padding:0 20px;color:#3A0710}
-.burger{display:none;background:none;border:0;width:48px;height:48px;color:var(--wine);cursor:pointer}
-.burger svg{width:28px;height:28px}
+.top{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:78px;gap:20px}
+.brand img{height:52px;width:auto}
+.nav{display:flex;align-items:center;gap:clamp(18px,2.6vw,38px)}
+.nav a:not(.btn){font-weight:600;font-size:.98rem;text-decoration:none;white-space:nowrap;padding:6px 0;position:relative}
+.nav a:not(.btn)::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--gold);transform:scaleX(0);transition:transform .25s}
+.nav a:not(.btn):hover::after{transform:scaleX(1)}
+.nav .btn{min-height:46px;padding:0 22px;white-space:nowrap}
+.burger{display:none;background:none;border:0;color:var(--wine);width:48px;height:48px;cursor:pointer}
+.burger .ic{width:28px;height:28px}
 
 /* Hero */
-.hero{padding:clamp(36px,6vw,72px) 0 clamp(56px,8vw,96px);overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,72px);align-items:center}
-.slogan{font-family:var(--serif);font-style:italic;font-size:1.25rem;color:var(--wine-2);margin-bottom:6px}
-.hero h1{font-size:clamp(4rem,13vw,9rem);font-weight:900;line-height:.86;letter-spacing:-.03em}
-.hero h1 span{display:block;color:var(--ink);font-size:.56em;line-height:1;letter-spacing:-.01em;margin-top:.1em}
-.hero .lead{margin:24px 0 26px}
+.hero{position:relative;background:linear-gradient(160deg,var(--wine-d) 0%,var(--wine) 55%,var(--wine-2) 100%);color:#fff;overflow:hidden;padding:clamp(40px,6vw,76px) 0 clamp(100px,11vw,150px)}
+.hero::before{content:"";position:absolute;inset:0;background:var(--tile);opacity:.12;-webkit-mask-image:linear-gradient(to right,#000,transparent 60%);mask-image:linear-gradient(to right,#000,transparent 60%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:clamp(24px,4vw,64px)}
+.eyebrow{display:flex;align-items:center;gap:12px;color:var(--gold-l);font-weight:700;font-size:.92rem;letter-spacing:.22em;text-transform:uppercase;margin-bottom:14px}
+.eyebrow .ic{width:34px;height:34px;stroke-width:1.5}
+.hero h1{color:#fff;font-size:clamp(4.4rem,9vw,8rem);line-height:.92;margin-bottom:22px}
+.hero h1 em{font-style:italic;font-weight:600;color:var(--gold-l);margin-left:.12em}
+.hero .lead{font-size:clamp(1.08rem,1.6vw,1.3rem);color:#F4E8E6;max-width:30em}
+.chips{display:flex;flex-wrap:wrap;gap:12px;list-style:none;margin:28px 0 30px}
+.chips li{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.07);border:1px solid rgba(232,210,154,.4);border-radius:16px;padding:10px 16px 10px 12px;font-size:.9rem;font-weight:600;line-height:1.25}
+.chips .ic{width:30px;height:30px;color:var(--gold-l)}
 .hero-cta{display:flex;flex-wrap:wrap;gap:14px}
-.hero-facts{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:8px;list-style:none;font-weight:500}
-.hero-facts li{display:flex;align-items:center;gap:10px}
-.hero-facts .ic{color:var(--orange-d);width:22px;height:22px}
-.arch{position:relative;justify-self:center;width:min(100%,430px)}
-.arch img{width:100%;aspect-ratio:3/4.1;object-fit:cover;object-position:46% 50%;border-radius:999px 999px 22px 22px;box-shadow:var(--shadow)}
-.arch::before{content:"";position:absolute;inset:-14px 14px 14px -14px;border:2px solid var(--gold);border-radius:999px 999px 26px 26px;z-index:-1}
-.arch-tag{position:absolute;left:-18px;bottom:36px;background:var(--wine);color:#fff;padding:14px 20px;border-radius:14px;box-shadow:var(--shadow);font-weight:600;line-height:1.25}
-.arch-tag b{display:block;font-family:var(--serif);font-size:1.5rem;color:var(--gold-l)}
+.hero-img{justify-self:end;width:min(100%,560px);aspect-ratio:1/1.14;padding:5px 0 5px 5px;background:var(--gold-g);border-radius:999px 0 0 999px;box-shadow:0 40px 70px -30px rgba(0,0,0,.7)}
+.hero-img img{width:100%;height:100%;object-fit:cover;object-position:50% 38%;border-radius:999px 0 0 999px}
+.hero-curve{position:absolute;left:0;right:0;bottom:-1px;height:clamp(46px,6vw,84px);background:#fff;border-radius:clamp(40px,6vw,90px) clamp(40px,6vw,90px) 0 0}
 
-/* Bandeau valeurs */
-.values{background:var(--wine);color:var(--gold-l);padding:20px 0}
-.values ul{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 56px;list-style:none;font-family:var(--serif);font-size:1.25rem;font-weight:500}
-.values li{display:flex;align-items:center;gap:14px}
-.values li::before{content:"";width:9px;height:9px;background:var(--orange);transform:rotate(45deg)}
+/* Sections */
+.section{padding:clamp(56px,7vw,96px) 0;position:relative}
+.sec-head{text-align:center;max-width:46rem;margin:0 auto clamp(30px,4vw,48px)}
+.sec-head h2{font-size:clamp(2.3rem,4.6vw,3.5rem);display:flex;align-items:center;justify-content:center;gap:clamp(14px,2.4vw,30px)}
+.sec-head h2::before,.sec-head h2::after{content:"";flex:1;max-width:120px;height:2px;background:linear-gradient(90deg,transparent,var(--gold));opacity:.9}
+.sec-head h2::after{background:linear-gradient(270deg,transparent,var(--gold))}
+.sec-head p{margin-top:14px;color:var(--muted);font-size:1.08rem}
 
-/* Offres : cartes d'embarquement */
-.offers{background:linear-gradient(var(--cream),var(--sand))}
-.offers h2{margin-bottom:14px}
-.offers .lead{margin-bottom:48px}
-.tickets{display:grid;gap:34px}
-.ticket{position:relative;display:grid;grid-template-columns:1fr 310px;background:var(--white);border-radius:var(--radius);box-shadow:var(--shadow)}
-.ticket::before,.ticket::after{content:"";position:absolute;right:296px;width:30px;height:30px;border-radius:50%;background:var(--sand);z-index:2}
-.ticket::before{top:-15px}
-.ticket::after{bottom:-15px}
-.t-main{padding:34px 38px 36px}
-.t-head{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-bottom:22px}
-.badge{display:inline-block;padding:5px 14px;border-radius:999px;font-weight:700;font-size:.9rem;background:var(--orange);color:#3A0710}
-.badge.alt{background:var(--wine);color:var(--gold-l)}
-.route{display:flex;align-items:center;gap:12px;font-family:var(--serif);font-size:clamp(1.5rem,3vw,2rem);font-weight:700;color:var(--wine);flex-wrap:wrap;line-height:1.15}
-.route .ic{color:var(--orange-d);width:28px;height:28px}
-.t-dates{display:flex;flex-wrap:wrap;gap:8px 30px;margin:6px 0 22px;color:var(--muted);font-weight:500}
-.t-dates b{color:var(--ink)}
-.inc{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:14px 26px}
-.inc li{display:flex;gap:12px;align-items:flex-start;line-height:1.4}
-.inc .ic{color:var(--wine-2);margin-top:1px}
-.inc small{display:block;color:var(--muted);font-size:.9rem}
-.t-stub{background:var(--wine);color:#fff;border-radius:0 var(--radius) var(--radius) 0;border-left:2px dashed rgba(232,210,154,.55);padding:34px 28px;display:flex;flex-direction:column;justify-content:center;gap:10px;text-align:center}
-.t-stub .from{color:var(--gold-l);font-weight:500}
-.price{font-family:var(--serif);font-weight:900;font-size:clamp(2.2rem,4vw,2.9rem);line-height:1;color:#fff}
-.price span{display:block;font-size:1.05rem;font-weight:700;color:var(--gold-l);margin-top:6px;letter-spacing:.04em}
-.seats{background:rgba(255,255,255,.1);border-radius:12px;padding:10px 12px;font-weight:600}
-.seats b{color:var(--orange)}
-.t-stub .btn{margin-top:8px;width:100%}
-.opt{margin-top:22px;padding:14px 18px;border-radius:12px;background:var(--sand);display:flex;gap:12px;align-items:center;font-weight:500}
-.opt .ic{color:var(--orange-d)}
+/* Offres */
+.offers{padding-top:clamp(36px,5vw,64px)}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,2.6vw,34px)}
+.card{position:relative;display:grid;grid-template-columns:36% 1fr;gap:clamp(16px,2vw,26px);background:#fff;border:1px solid var(--line);border-radius:26px;padding:16px;box-shadow:0 24px 50px -30px rgba(90,15,30,.4)}
+.card.plus{border:2px solid var(--gold)}
+.card .ph{border-radius:18px;overflow:hidden;min-height:100%}
+.card .ph img{width:100%;height:100%;object-fit:cover}
+.card .body{padding:8px 8px 8px 0;display:flex;flex-direction:column}
+.tag{align-self:flex-start;background:var(--gold-g);color:var(--wine-d);font-weight:800;font-size:.82rem;padding:5px 14px;border-radius:999px;margin-bottom:10px}
+.card.plus .tag{position:absolute;top:-1px;right:22px;border-radius:0 0 14px 14px;margin:0;padding:8px 16px}
+.card h3{font-size:clamp(1.9rem,2.6vw,2.4rem);margin-bottom:12px}
+.price{display:inline-flex;align-items:baseline;gap:8px;align-self:flex-start;background:var(--cream);border:1px solid var(--line);border-radius:14px;padding:6px 16px;margin-bottom:14px;color:var(--wine)}
+.price b{font:700 clamp(1.7rem,2.5vw,2.2rem)/1 var(--serif)}
+.price span{font-weight:800;font-size:.9rem}
+.dates{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:.93rem;margin-bottom:14px}
+.dates span{display:flex;align-items:center;gap:8px;color:var(--muted)}
+.dates b{color:var(--ink)}
+.dates .ic{color:var(--wine);width:18px;height:18px}
+.inc{list-style:none;display:grid;gap:7px;margin-bottom:16px;font-size:.93rem}
+.inc li{display:flex;gap:10px;line-height:1.35}
+.inc li::before{content:"";flex:none;width:18px;height:18px;margin-top:2px;background:var(--wine) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/12px no-repeat;border-radius:50%}
+.inc small{display:block;color:var(--muted);font-size:.84rem}
+.note{font-size:.88rem;color:var(--muted);margin:-4px 0 14px}
+.note b{color:var(--wine)}
+.card .btn{margin-top:auto;width:100%}
 
-/* Accompagnement */
-.care .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,6vw,84px);align-items:center}
-.photo-stack{position:relative}
-.photo-stack .big{width:100%;aspect-ratio:4/4.6;object-fit:cover;border-radius:var(--radius);box-shadow:var(--shadow)}
-.photo-stack .small{position:absolute;right:-22px;bottom:-30px;width:52%;aspect-ratio:16/10;object-fit:cover;border-radius:14px;border:6px solid var(--cream);box-shadow:var(--shadow)}
-.care h2{margin-bottom:34px}
-.care-list{list-style:none;display:grid;gap:26px}
-.care-list li{display:grid;grid-template-columns:56px 1fr;gap:18px}
-.care-list .ico{width:56px;height:56px;border-radius:16px;background:var(--wine);color:var(--gold-l);display:grid;place-items:center}
-.care-list h3{font-size:1.25rem;margin-bottom:4px}
-.care-list p{color:var(--muted)}
+/* Étapes */
+.steps{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(10px,1.6vw,22px);counter-reset:s;max-width:1100px;margin:0 auto}
+.steps li{display:flex;align-items:flex-start;gap:14px;position:relative}
+.steps li:not(:last-child)::after{content:"";position:absolute;right:-16px;top:26px;width:12px;height:12px;border-top:2px solid var(--gold);border-right:2px solid var(--gold);transform:rotate(45deg);opacity:.9}
+.steps .ico{flex:none;width:58px;height:58px;border-radius:18px;background:var(--cream);border:1px solid var(--line);display:grid;place-items:center;color:var(--wine)}
+.steps .ico .ic{width:28px;height:28px}
+.steps h3{font-size:1.45rem;margin-bottom:2px}
+.steps p{font-size:.9rem;color:var(--muted);line-height:1.4}
+.docs{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;list-style:none;margin:clamp(28px,3.4vw,42px) auto 0;max-width:900px}
+.docs li{display:flex;align-items:center;gap:9px;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:.9rem;font-weight:600;background:#fff}
+.docs .ic{color:var(--wine);width:20px;height:20px}
+.docs-title{text-align:center;margin-top:clamp(30px,4vw,48px);font:700 1.3rem var(--serif);color:var(--wine)}
 
-/* Dossier + étapes */
-.steps-sec{background:var(--white)}
-.steps-sec .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,80px)}
-.steps-sec h2{margin-bottom:28px;font-size:clamp(1.8rem,3.6vw,2.7rem)}
-.docs{list-style:none;display:grid;gap:12px}
-.docs li{display:flex;align-items:center;gap:16px;padding:16px 20px;border-radius:14px;background:var(--cream);font-weight:500}
-.docs .ic{color:var(--wine-2);width:28px;height:28px}
-.seq{list-style:none;counter-reset:s;display:grid;gap:0;position:relative}
-.seq li{counter-increment:s;position:relative;padding:0 0 30px 64px}
-.seq li:last-child{padding-bottom:0}
-.seq li::before{content:counter(s);position:absolute;left:0;top:0;width:44px;height:44px;border-radius:50%;background:var(--wine);color:var(--gold-l);display:grid;place-items:center;font:700 1.15rem var(--serif);z-index:1}
-.seq li::after{content:"";position:absolute;left:21px;top:44px;bottom:0;width:2px;background:var(--gold)}
-.seq li:last-child::after{display:none}
-.seq b{display:block;font-family:var(--serif);font-size:1.2rem;color:var(--wine);margin-bottom:2px}
-.seq span{color:var(--muted)}
+/* Pourquoi */
+.why{background:var(--cream);border:1px solid var(--line);border-radius:26px;display:grid;grid-template-columns:1.25fr repeat(4,1fr);align-items:center;gap:10px;padding:clamp(18px,2.4vw,30px)}
+.why h2{font-size:clamp(1.9rem,2.8vw,2.5rem);padding-right:16px;border-right:1px solid rgba(200,162,74,.6);margin-right:6px}
+.why li{list-style:none;text-align:center;padding:6px 10px;font-weight:600;font-size:.95rem;line-height:1.35}
+.why .ic{display:block;margin:0 auto 8px;width:36px;height:36px;color:var(--gold);stroke-width:1.5}
 
-/* Galerie */
-.gallery{padding-bottom:0}
-.gallery .grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:14px;height:min(52vw,460px)}
-.gallery img{width:100%;height:100%;object-fit:cover;border-radius:var(--radius)}
-.gallery .grid > :first-child{grid-row:span 1}
+/* Équipe */
+.team .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(28px,5vw,80px);align-items:center}
+.team-ph{position:relative;justify-self:center;width:min(100%,380px)}
+.team-ph::before{content:"";position:absolute;inset:-14px 14px 14px -14px;border:2px solid var(--gold);border-radius:999px 999px 28px 28px;opacity:.8}
+.team-ph img{position:relative;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:50% 70%;border-radius:999px 999px 28px 28px;box-shadow:0 30px 60px -30px rgba(90,15,30,.55)}
+.team h2{font-size:clamp(2.3rem,4.2vw,3.3rem);margin-bottom:16px}
+.team .lead{color:var(--muted);font-size:1.1rem;max-width:34em}
+.care-list{list-style:none;display:grid;gap:16px;margin:26px 0 30px}
+.care-list li{display:flex;gap:16px;align-items:flex-start}
+.care-list .ico{flex:none;width:48px;height:48px;border-radius:14px;background:var(--cream);border:1px solid var(--line);display:grid;place-items:center;color:var(--wine)}
+.care-list h3{font-size:1.4rem;margin-bottom:2px}
+.care-list p{font-size:.95rem;color:var(--muted);line-height:1.45}
 
-/* FAQ */
-.faq .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(28px,6vw,80px)}
-details{border-bottom:1px solid rgba(94,13,24,.18);padding:6px 0}
-summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 0;font-weight:600;font-size:1.08rem;min-height:48px}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";font:500 1.8rem/1 var(--serif);color:var(--orange-d);transition:transform .25s}
-details[open] summary::after{transform:rotate(45deg)}
-details p{padding:0 0 18px;color:var(--muted);max-width:60ch}
+/* Vidéos */
+.reel{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,2vw,26px);max-width:980px;margin:0 auto}
+.reel figure{position:relative;border-radius:24px;overflow:hidden;background:var(--wine-d);aspect-ratio:9/16;box-shadow:0 24px 50px -28px rgba(90,15,30,.6);border:3px solid #fff;outline:1.5px solid var(--gold)}
+.reel video{width:100%;height:100%;object-fit:cover}
+.reel figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 12px;color:#fff;font-weight:700;font-size:.9rem;background:linear-gradient(0deg,rgba(40,6,14,.85),transparent);pointer-events:none}
+.mute{position:absolute;top:10px;right:10px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(0,0,0,.5);color:#fff;display:grid;place-items:center;cursor:pointer}
+.mute .ic{width:20px;height:20px}
 
-/* Formulaires */
-.form-card{background:var(--white);border-radius:var(--radius);box-shadow:var(--shadow);padding:clamp(24px,4vw,40px)}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.field{display:flex;flex-direction:column;gap:6px;margin-bottom:18px}
-.field label{font-weight:600;font-size:.95rem}
-.field label i{color:var(--wine-2);font-style:normal}
-.field input,.field select,.field textarea{font:inherit;color:var(--ink);background:var(--cream);border:1.5px solid #D9CDB6;border-radius:12px;padding:12px 14px;min-height:50px;width:100%;transition:border-color .2s,box-shadow .2s}
-.field textarea{min-height:112px;resize:vertical}
-.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--wine-2);box-shadow:0 0 0 4px rgba(245,130,32,.28)}
-.field.bad input,.field.bad select,.field.bad textarea{border-color:#B3261E}
-.err{color:#B3261E;font-size:.88rem;min-height:0}
-.consent{display:flex;gap:12px;align-items:flex-start;font-size:.92rem;color:var(--muted);margin-bottom:20px}
-.consent input{width:22px;height:22px;margin-top:2px;accent-color:var(--wine);flex:none}
-.hp{position:absolute;left:-9999px;opacity:0}
-.status{margin-top:16px;padding:14px 16px;border-radius:12px;font-weight:500;display:none}
-.status.ok{display:block;background:#E8F3EA;color:#14532D}
-.status.ko{display:block;background:#FBE9E7;color:#8C1D18}
-.form-card .btn{width:100%}
-.form-card .btn[disabled]{opacity:.65;cursor:progress}
-
-.signup .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(28px,6vw,80px);align-items:start}
-.signup h2{margin-bottom:18px}
-.signup .recap{margin-top:30px;padding:22px 24px;border-radius:var(--radius);background:var(--wine);color:#fff}
-.signup .recap h3{color:var(--gold-l);font-size:1.1rem;margin-bottom:8px}
-.signup .recap ul{list-style:none;display:grid;gap:6px}
+/* Bande formulaire */
+.band{background:linear-gradient(160deg,var(--wine-d),var(--wine) 60%,var(--wine-2));color:#fff;border-radius:clamp(36px,5vw,70px) clamp(36px,5vw,70px) 0 0;padding:clamp(48px,6vw,80px) 0;position:relative;overflow:hidden}
+.band::before{content:"";position:absolute;inset:0;background:var(--tile);opacity:.1;-webkit-mask-image:linear-gradient(to left,#000,transparent 55%);mask-image:linear-gradient(to left,#000,transparent 55%)}
+.band .wrap{position:relative;display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(24px,4vw,64px);align-items:center}
+.band .eyebrow{letter-spacing:.04em;text-transform:none;font-size:1.05rem;margin-bottom:10px}
+.band h2{color:#fff;font-size:clamp(2.2rem,4vw,3.2rem);margin-bottom:12px}
+.band .sub{color:#EBD9D5;max-width:26em}
+.bandform .row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-bottom:16px}
+.field label{display:block;font-weight:700;font-size:.88rem;margin-bottom:6px}
+.field label i{color:var(--orange);font-style:normal}
+.field input,.field select,.field textarea{width:100%;font:500 16px/1.3 var(--sans);color:var(--ink);background:#fff;border:2px solid transparent;border-radius:14px;padding:14px 16px;min-height:52px;appearance:none;-webkit-appearance:none}
+.field select{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235A0F1E' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") right 14px center/18px no-repeat;padding-right:42px}
+.field textarea{min-height:96px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--gold)}
+.field.bad input,.field.bad select,.field.bad textarea{border-color:#FF8A76}
+.err{display:block;font-size:.84rem;font-weight:700;color:#FFC9BD;min-height:0;margin-top:4px}
+.err:empty{display:none}
+.more{margin:2px 0 14px}
+.more summary{cursor:pointer;font-weight:700;color:var(--gold-l);list-style:none;display:inline-flex;align-items:center;gap:8px;padding:8px 0}
+.more summary::-webkit-details-marker{display:none}
+.more summary::after{content:"+";font-size:1.4rem;line-height:1}
+.more[open] summary::after{content:"–"}
+.more .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:8px}
+.more .grid .full{grid-column:1/-1}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:.9rem;margin-bottom:16px;color:#F1E3DF}
+.consent input{width:22px;height:22px;margin-top:1px;accent-color:var(--gold);flex:none}
+.bandform .btn{min-width:min(100%,320px)}
+.status{margin-top:14px;font-weight:700;font-size:.95rem}
+.status:empty{display:none}
+.status.ok{color:#CFF5D8}
+.status.ko{color:#FFC9BD}
+.status a{color:inherit}
 
 /* Apporteurs */
-.partners{background:var(--wine);color:#fff;position:relative;overflow:hidden}
-.partners::before{content:"";position:absolute;inset:0;background:
-  radial-gradient(circle at 12% 0%,rgba(245,130,32,.22),transparent 38%),
-  radial-gradient(circle at 100% 100%,rgba(200,162,74,.18),transparent 40%)}
-.partners .wrap{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,84px);align-items:start}
-.partners h2{color:#fff;max-width:14ch;margin-bottom:22px}
-.partners .lead{color:#EBD9DC;margin-bottom:32px}
-.perks{list-style:none;display:grid;gap:22px;margin-bottom:32px}
-.perks li{display:grid;grid-template-columns:44px 1fr;gap:16px;align-items:start}
-.perks .ico{width:44px;height:44px;border-radius:12px;background:rgba(232,210,154,.16);color:var(--gold-l);display:grid;place-items:center}
-.perks b{display:block;font-family:var(--serif);font-size:1.2rem;color:#fff;margin-bottom:2px}
-.perks span{color:#EBD9DC}
+.partners .panel{background:var(--wine);color:#fff;border-radius:34px;padding:clamp(26px,4vw,56px);display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(24px,4vw,56px);position:relative;overflow:hidden}
+.partners .panel::before{content:"";position:absolute;inset:0;background:var(--tile);opacity:.08}
+.partners .panel>*{position:relative}
+.partners h2{color:#fff;font-size:clamp(2.2rem,4vw,3.1rem);margin-bottom:14px}
+.partners .lead{color:#EBD9D5}
+.perks{list-style:none;display:grid;gap:18px;margin:26px 0 28px}
+.perks li{display:flex;gap:14px}
+.perks .ico{flex:none;width:46px;height:46px;border-radius:14px;background:rgba(255,255,255,.1);border:1px solid rgba(232,210,154,.5);display:grid;place-items:center;color:var(--gold-l)}
+.perks b{display:block;font:700 1.35rem/1.15 var(--serif);color:#fff}
+.perks span{font-size:.93rem;color:#EBD9D5;line-height:1.4;display:block}
+.partners .formbox{background:#fff;color:var(--ink);border-radius:24px;padding:clamp(20px,2.6vw,32px)}
+.partners .formbox h3{font-size:1.9rem;margin-bottom:16px}
+.formbox .grid2,.contact .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+.formbox .field input,.formbox .field select,.formbox .field textarea,.contact .field input,.contact .field select,.contact .field textarea{background-color:#fff;border:1.5px solid #D9CDB7}
+.formbox .field select,.contact .field select{background-color:#fff}
+.formbox .field input:focus,.formbox .field select:focus,.formbox .field textarea:focus,.contact .field input:focus,.contact .field select:focus,.contact .field textarea:focus{border-color:var(--wine)}
+.formbox .field.bad input,.formbox .field.bad select,.formbox .field.bad textarea,.contact .field.bad input,.contact .field.bad select,.contact .field.bad textarea{border-color:#C0392B}
+.formbox .err,.contact .err{color:#B3261E}
+.formbox .consent,.contact .consent{color:var(--muted)}
+.formbox .consent input,.contact .consent input{accent-color:var(--wine)}
+.formbox .status.ok,.contact .status.ok{color:#1E7B3A}
+.formbox .status.ko,.contact .status.ko{color:#B3261E}
+.formbox .field{margin-bottom:14px}
+.formbox .grid2 .field,.contact .grid2 .field{margin-bottom:0}
+
+/* Talbiya */
+.dua{text-align:center;padding:clamp(40px,5vw,64px) 0;background:#fff}
+.dua .ar{font:400 clamp(2.2rem,5vw,3.4rem)/1.4 var(--arabic);color:var(--wine)}
+.dua .fr{font:italic 600 1.4rem var(--serif);color:var(--muted)}
+.dua .orn{width:44px;height:44px;margin:0 auto 6px;background:var(--orn) center/contain no-repeat}
+
+/* FAQ */
+.faq .list{max-width:820px;margin:0 auto;display:grid;gap:12px}
+.faq details{border:1px solid var(--line);border-radius:18px;background:#fff;overflow:hidden}
+.faq summary{cursor:pointer;list-style:none;padding:18px 54px 18px 22px;font-weight:700;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:22px;top:50%;transform:translateY(-50%);font-size:1.6rem;color:var(--gold);font-weight:400}
+.faq details[open] summary::after{content:"–"}
+.faq details[open]{border-color:var(--gold);background:var(--cream)}
+.faq details p{padding:0 22px 20px;color:var(--muted)}
 
 /* Contact */
-.contact h2{margin-bottom:34px}
-.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:34px}
-.cc{display:flex;flex-direction:column;gap:4px;padding:24px;border-radius:var(--radius);background:var(--white);text-decoration:none;box-shadow:var(--shadow);transition:transform .2s}
-.cc:hover{transform:translateY(-3px)}
-.cc .ic{color:var(--orange-d);width:30px;height:30px;margin-bottom:8px}
-.cc small{color:var(--muted);font-weight:500}
-.cc b{font-size:1.3rem;font-family:var(--serif);color:var(--wine)}
+.cgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:28px}
+.cc{display:flex;flex-direction:column;gap:2px;align-items:center;text-align:center;text-decoration:none;background:var(--cream);border:1px solid var(--line);border-radius:20px;padding:22px 16px;transition:transform .2s,border-color .2s}
+.cc:hover{transform:translateY(-3px);border-color:var(--gold)}
+.cc .ic{width:30px;height:30px;color:var(--wine);margin-bottom:6px}
+.cc small{color:var(--muted);font-weight:600}
+.cc b{font:700 1.5rem/1.2 var(--serif);color:var(--wine)}
+.contact .formbox{max-width:860px;margin:0 auto;border:1px solid var(--line);border-radius:24px;padding:clamp(20px,3vw,34px);background:#fff;box-shadow:0 24px 50px -34px rgba(90,15,30,.5)}
 
 /* Pied de page */
-.foot{background:var(--ink);color:#C9D1CF;padding:48px 0 30px}
-.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px;align-items:center}
-.foot img{height:60px;width:auto;background:var(--cream);border-radius:12px;padding:6px 10px}
+.foot{background:var(--wine-d);color:#F1E3DF;padding:36px 0 28px}
+.foot .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 30px}
+.foot img{height:56px;width:auto;background:#fff;border-radius:12px;padding:6px 10px}
 .foot nav{display:flex;flex-wrap:wrap;gap:8px 24px}
-.foot a{text-decoration:none}
-.foot a:hover{color:#fff;text-decoration:underline}
-.copy{width:100%;border-top:1px solid rgba(255,255,255,.14);padding-top:20px;font-size:.9rem}
+.foot nav a{text-decoration:none;font-weight:600;font-size:.95rem}
+.foot nav a:hover{color:var(--gold-l)}
+.foot .partner-note{width:100%;display:flex;align-items:center;gap:10px;font-weight:700;color:var(--gold-l);border-top:1px solid rgba(255,255,255,.12);padding-top:16px}
+.foot .partner-note::before{content:"";flex:none;width:20px;height:20px;background:var(--gold-l);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 2 3 6v6c0 5 3.8 8.7 9 10 5.2-1.3 9-5 9-10V6z'/%3E%3Cpath d='m9 12 2 2 4-4'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 2 3 6v6c0 5 3.8 8.7 9 10 5.2-1.3 9-5 9-10V6z'/%3E%3Cpath d='m9 12 2 2 4-4'/%3E%3C/svg%3E") center/contain no-repeat}
+.foot .copy{width:100%;font-size:.86rem;color:#CDB9B6}
 
-.wa-float{position:fixed;right:18px;bottom:18px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 10px 24px -8px rgba(0,0,0,.5)}
-.wa-float svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+/* WhatsApp + barre mobile */
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:70;width:58px;height:58px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 12px 26px -8px rgba(0,0,0,.45)}
+.wa-float svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.wa-float::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25D366;animation:ring 2.6s ease-out infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.6);opacity:0}}
+.cta-bar,.cta-wa{display:none}
 
-/* Entrée du hero : un seul moment orchestré */
-@media (prefers-reduced-motion:no-preference){
-  .hero h1,.hero .slogan,.hero .lead,.quick,.hero-facts{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
-  .hero .slogan{animation-delay:.05s}
-  .hero h1{animation-delay:.15s}
-  .hero .lead{animation-delay:.3s}
-  .quick{animation-delay:.35s}
-  .hero-facts{animation-delay:.5s}
-  @keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
-}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-
-/* ===== Style islamique : bismillah, motifs, ornements ===== */
-.bismillah{background:var(--wine);color:var(--gold-l);text-align:center;font:400 1.5rem/1 var(--arabic);padding:12px 12px 8px;border-bottom:2px solid var(--gold)}
-.section h2::before{content:"";display:block;width:38px;height:38px;margin-bottom:16px;background:var(--orn) center/contain no-repeat}
-.hero{position:relative}
-.hero::before{content:"";position:absolute;right:0;top:0;width:58%;height:100%;background:var(--tile);background-size:96px;opacity:.2;-webkit-mask-image:linear-gradient(to left,#000,transparent);mask-image:linear-gradient(to left,#000,transparent)}
-.hero .wrap{position:relative;z-index:1}
-.arch{isolation:isolate}
-.arch::after{content:"";position:absolute;inset:-32px 32px 32px -32px;border:1px solid var(--gold-l);border-radius:999px 999px 30px 30px;z-index:-1}
-.star-spin{position:absolute;width:150%;left:-25%;top:-14%;color:var(--gold);opacity:.4;z-index:-2;animation:spin 90s linear infinite;pointer-events:none}
-.star-spin svg{width:100%;height:auto;fill:none;stroke:currentColor;stroke-width:.8}
-.arch-tag{animation:float 5s ease-in-out infinite}
-.values{position:relative}
-.values::before{content:"";position:absolute;inset:0;background:var(--tile);background-size:60px;opacity:.2}
-.values ul{position:relative}
-.offers{position:relative}
-.offers::before{content:"";position:absolute;inset:0;background:var(--tile);background-size:110px;opacity:.09;pointer-events:none}
-.offers .wrap{position:relative}
-.t-stub{position:relative;overflow:hidden}
-.t-stub::before{content:"";position:absolute;inset:0;background:var(--tile);background-size:72px;opacity:.16}
-.t-stub>*{position:relative}
-.ticket{transition:box-shadow .3s}
-.ticket:hover{box-shadow:0 28px 50px -22px rgba(60,10,20,.55)}
-.photo-stack .big{border-radius:999px 999px var(--radius) var(--radius)}
-.partners::after{content:"";position:absolute;inset:0;background:var(--tile);background-size:90px;opacity:.1;pointer-events:none}
-.partners .wrap{z-index:1}
-.dua{background:var(--ink);text-align:center;padding:clamp(56px,8vw,96px) 0;position:relative;overflow:hidden}
-.dua::before{content:"";position:absolute;inset:0;background:var(--tile);background-size:80px;opacity:.12}
-.dua .wrap{position:relative}
-.dua .ar{font:700 clamp(2.4rem,7vw,4.6rem)/1.5 var(--arabic);color:var(--gold-l)}
-.dua .fr{font:italic 500 1.25rem var(--serif);color:#C9D1CF;margin-top:6px}
-.foot{position:relative;padding-top:64px}
-.foot::before{content:"";position:absolute;left:0;right:0;top:0;height:22px;background:var(--wine) var(--tile) repeat-x;background-size:22px 22px;border-bottom:2px solid var(--gold)}
-.btn-primary{position:relative;overflow:hidden}
-.btn-primary::after{content:"";position:absolute;top:0;left:-70%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg)}
-.btn-primary:hover::after{animation:shine .8s ease}
-.wa-float::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25D366;animation:ring 2.4s ease-out infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
-@keyframes shine{to{left:130%}}
-@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.7);opacity:0}}
-.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+/* Animations discrètes */
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.hero .eyebrow,.hero h1,.hero .lead,.chips,.hero-cta{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+.hero h1{animation-delay:.08s}.hero .lead{animation-delay:.16s}.chips{animation-delay:.24s}.hero-cta{animation-delay:.32s}
+.hero-img{animation:rise 1s .15s cubic-bezier(.2,.7,.2,1) both}
+.js .reveal{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
 .js .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){
-  .star-spin,.arch-tag,.wa-float::after{animation:none}
-  .js .reveal{opacity:1;transform:none;transition:none}
-  .btn-primary:hover::after{animation:none}
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .reveal{opacity:1;transform:none}
 }
 
-/* Responsive */
-@media (max-width:980px){
-  .hero .wrap,.care .wrap,.steps-sec .wrap,.faq .wrap,.signup .wrap,.partners .wrap{grid-template-columns:1fr}
-  .arch-tag{left:auto;right:-6px}
-  .ticket{grid-template-columns:1fr}
-  .ticket::before,.ticket::after{right:auto;top:auto;bottom:auto}
-  .ticket::before{left:-15px;top:auto;bottom:calc(var(--stub,300px) - 15px)}
-  .ticket::after{right:-15px;left:auto;bottom:calc(var(--stub,300px) - 15px)}
-  .t-stub{border-radius:0 0 var(--radius) var(--radius);border-left:0;border-top:2px dashed rgba(232,210,154,.55);--stub:300px}
-  .ticket{--stub:300px}
-  .photo-stack{max-width:520px}
-  .photo-stack .small{right:-8px}
-  h2{max-width:none}
-  .contact-grid{grid-template-columns:1fr}
-}
-@media (max-width:760px){
+/* ===== Tablette ===== */
+@media (max-width:1080px){
   .burger{display:block}
-  .nav{position:absolute;top:76px;left:0;right:0;background:var(--cream);flex-direction:column;align-items:stretch;gap:0;padding:8px 20px 20px;border-bottom:1px solid rgba(94,13,24,.15);display:none}
+  .nav{position:absolute;top:78px;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;gap:0;padding:6px 20px 20px;border-bottom:1px solid var(--line);display:none;box-shadow:0 20px 30px -20px rgba(0,0,0,.25)}
   .nav.open{display:flex}
-  .nav a{padding:14px 4px;border-bottom:1px solid rgba(94,13,24,.08)}
-  .nav .btn{margin-top:12px;border:0}
-  .inc{grid-template-columns:1fr}
-  .grid2{grid-template-columns:1fr}
-  .gallery .grid{grid-template-columns:1fr 1fr;height:auto}
-  .gallery .grid img{aspect-ratio:1/1.1}
-  .gallery .grid > :first-child{grid-column:span 2;aspect-ratio:16/10}
-  .t-main{padding:26px 22px}
-  .values ul{gap:8px 28px;font-size:1.05rem}
+  .nav a:not(.btn){padding:15px 4px;border-bottom:1px solid var(--line)}
+  .nav a:not(.btn)::after{display:none}
+  .nav .btn{margin-top:14px}
+  .cards{grid-template-columns:1fr}
+  .card{grid-template-columns:34% 1fr}
+  .steps{grid-template-columns:1fr 1fr;row-gap:26px}
+  .steps li:nth-child(2)::after,.steps li:last-child::after{display:none}
+  .why{grid-template-columns:repeat(4,1fr)}
+  .why h2{grid-column:1/-1;border:0;margin:0 0 8px;padding:0;text-align:center}
+  .team .wrap,.band .wrap{grid-template-columns:1fr}
+  .partners .panel{grid-template-columns:1fr}
 }
-
-/* ===== Équilibre, formulaire rapide, mobile ===== */
-html,body{overflow-x:clip}
-.quick{position:relative;border:1.5px solid var(--gold);padding:clamp(22px,3vw,34px);box-shadow:0 28px 56px -26px rgba(60,10,20,.55)}
-.quick::before{content:"";position:absolute;left:50%;top:-22px;width:44px;height:44px;margin-left:-22px;background:var(--cream) var(--orn) center/30px no-repeat;border-radius:50%}
-.q-badge{display:inline-block;background:var(--wine);color:var(--gold-l);font-weight:600;font-size:.85rem;padding:5px 14px;border-radius:999px;margin:6px 0 14px}
-.q-title{font:700 clamp(1.6rem,3vw,2rem)/1.1 var(--serif);color:var(--wine)}
-.q-sub{color:var(--muted);margin:8px 0 22px;font-size:.98rem}
-.q-more{display:block;text-align:center;margin-top:16px;font-weight:600;color:var(--wine-2);text-underline-offset:5px}
-.signup{overflow:hidden;background:var(--cream)}
-.signup .form-card{border:1.5px solid var(--gold);border-top:5px solid var(--orange)}
-.signup .arch{width:min(100%,330px);margin:56px 0 44px 14px;justify-self:start}
-.signup .arch img{aspect-ratio:4/4.4}
-.signup .star-spin{display:none}
-.care{background:var(--sand)}
-.care .photo-stack .small{border-color:var(--sand)}
-.cta-bar,.cta-wa{display:none}
-.field input,.field select,.field textarea{font-size:16px}
-
-@media (max-width:980px){
-  .signup .wrap{gap:22px}
-  .signup .wrap>div{display:contents}
-  .signup h2{order:1;margin-bottom:0}
-  .signup .lead{order:2}
-  .signup .form-card{order:3}
-  .signup .arch{order:4;margin:30px auto 22px;width:min(72%,270px)}
-  .signup .arch img{aspect-ratio:1/1.1}
-  .signup .arch-tag{left:auto;right:-16px;bottom:20px;padding:10px 14px;font-size:.9rem}
-  .signup .arch-tag b{font-size:1.15rem}
-  .signup .recap{order:5;margin-top:0}
-  .arch-tag{left:auto;right:-6px}
+@media (max-width:900px){
+  .hero .wrap{grid-template-columns:1fr}
+  .hero-img{justify-self:center;width:min(100%,460px);aspect-ratio:1/1;border-radius:36px;padding:4px}
+  .hero-img img{border-radius:32px}
+  .hero-text{text-align:left}
 }
+/* ===== Smartphone ===== */
 @media (max-width:760px){
   body{font-size:16px;padding-bottom:84px}
-  .wrap{width:min(1160px,100% - 32px)}
-  html{scroll-padding-top:68px}
-  .bismillah{font-size:1.25rem;padding:9px 12px 6px}
-  .top .wrap{height:64px}
+  html{scroll-padding-top:70px}
+  .wrap{width:min(1200px,100% - 32px)}
+  .top .wrap{height:66px}
   .brand img{height:44px}
-  .nav{top:64px}
-  .section{padding:52px 0}
-  h2{font-size:clamp(1.7rem,7.4vw,2.1rem)}
-  .section h2::before{width:30px;height:30px;margin-bottom:12px}
-  .lead{font-size:1.04rem}
-  .hero{padding:26px 0 44px}
-  .hero .wrap{gap:26px}
-  .hero h1{font-size:3.6rem;line-height:.95}
-  .hero h1 span{display:inline-block;font-size:.66em;margin:0 0 0 .14em}
-  .slogan{font-size:1.1rem}
-  .hero .lead{margin:14px 0 4px}
-  .hero-facts{display:none}
-  .quick{padding:26px 20px 22px}
-  .values{padding:14px 0}
-  .values ul{gap:6px 22px;font-size:.98rem}
-  .values li{gap:9px}
-  .offers .lead{margin-bottom:30px}
-  .tickets{gap:26px}
-  .ticket::before,.ticket::after{display:none}
-  .t-main{padding:24px 20px 22px}
-  .route{font-size:1.4rem}
-  .route .ic{width:22px;height:22px}
-  .t-stub{padding:24px 20px;gap:8px}
-  .price{font-size:2.4rem}
-  .care-list{gap:20px}
-  .care-list li{grid-template-columns:48px 1fr;gap:14px}
-  .care-list .ico{width:48px;height:48px;border-radius:14px}
-  .photo-stack{margin-bottom:34px}
-  .docs li{padding:14px 16px}
-  .perks{gap:18px}
-  .partners .btn{width:100%}
-  .cc{flex-direction:row;flex-wrap:wrap;align-items:center;column-gap:14px;padding:18px 20px}
-  .cc .ic{margin:0;width:26px;height:26px}
-  .cc small{flex:1 1 60%}
-  .cc b{flex:1 1 100%;font-size:1.2rem;margin-left:40px}
-  .contact-grid{gap:12px;margin-bottom:24px}
-  .form-card{padding:22px 18px}
-  .foot{padding-bottom:20px}
+  .nav{top:66px}
+  .hero{padding:30px 0 96px}
+  .eyebrow{font-size:.78rem;letter-spacing:.18em}
+  .eyebrow .ic{width:28px;height:28px}
+  .hero h1{font-size:clamp(4rem,19vw,5.4rem)}
+  .chips{gap:8px;margin:22px 0 24px}
+  .chips li{padding:8px 12px 8px 10px;font-size:.84rem;gap:9px}
+  .chips .ic{width:24px;height:24px}
+  .hero-cta .btn{flex:1 1 100%}
+  .hero-img{aspect-ratio:4/4.6}
+  .section{padding:48px 0}
+  .sec-head h2{font-size:clamp(1.9rem,8vw,2.4rem);gap:12px}
+  .sec-head h2::before,.sec-head h2::after{max-width:36px}
+  .card{grid-template-columns:1fr;padding:14px}
+  .card .ph{height:230px;min-height:0}
+  .card .ph img{object-position:50% 30%}
+  .card .body{padding:4px 4px 6px}
+  .card.plus .tag{right:16px}
+  .steps{grid-template-columns:1fr}
+  .steps li::after{display:none!important}
+  .why{grid-template-columns:1fr 1fr;row-gap:14px}
+  .reel{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding:4px 16px 14px;margin:0 -16px;-webkit-overflow-scrolling:touch}
+  .reel figure{flex:0 0 70%;scroll-snap-align:center}
+  .team-ph{width:min(86%,320px)}
+  .bandform .row{grid-template-columns:1fr}
+  .more .grid{grid-template-columns:1fr}
+  .bandform .btn{width:100%}
+  .formbox .grid2,.contact .grid2{grid-template-columns:1fr}
+  .formbox .grid2 .field,.contact .grid2 .field{margin-bottom:0}
+  .partners .panel{border-radius:26px;padding:24px 18px}
+  .cgrid{grid-template-columns:1fr}
+  .cc{flex-direction:row;flex-wrap:wrap;justify-content:flex-start;text-align:left;align-items:center;column-gap:14px;padding:16px 18px}
+  .cc .ic{margin:0}
+  .cc small{flex:1}
+  .cc b{flex:1 1 100%;padding-left:44px}
   .foot .wrap{flex-direction:column;align-items:flex-start}
   .wa-float{display:none}
-  .cta-bar{display:flex;align-items:center;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:70;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(251,244,232,.97);backdrop-filter:blur(10px);border-top:2px solid var(--gold);transform:translateY(115%);transition:transform .3s ease}
+  .cta-bar{display:flex;align-items:center;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:70;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);backdrop-filter:blur(10px);border-top:2px solid var(--gold);transform:translateY(115%);transition:transform .3s ease}
   .cta-bar.show{transform:none}
-  .cta-bar .btn{flex:1;min-height:52px}
+  .cta-bar .btn{flex:1;white-space:nowrap}
   .cta-wa{display:grid;place-items:center;flex:none;width:52px;height:52px;border-radius:50%;background:#25D366;color:#fff}
   .cta-wa .ic{width:26px;height:26px}
 }
-@media (prefers-reduced-motion:reduce){.cta-bar{transition:none}}
-
-/* ===== Bannière d'accueil + écrans larges ===== */
-.hero{background:linear-gradient(95deg,rgba(50,6,14,.92) 0%,rgba(94,13,24,.74) 36%,rgba(94,13,24,.18) 68%,rgba(94,13,24,.05) 100%),url("img/mosquee.jpg") 50% 52%/cover no-repeat;color:#fff;border-bottom:3px solid var(--gold);min-height:min(92vh,820px);display:flex;align-items:center;padding:clamp(40px,6vw,84px) 0}
-.hero::before{width:100%;opacity:.1;-webkit-mask-image:linear-gradient(to left,#000,transparent 70%);mask-image:linear-gradient(to left,#000,transparent 70%)}
-.hero .slogan{color:var(--gold-l)}
-.hero h1{color:#fff;text-shadow:0 4px 30px rgba(0,0,0,.35)}
-.hero h1 span{color:var(--gold-l)}
-.hero .lead{color:#F3E7E3}
-.hero-facts{color:#fff}
-.hero-facts .ic{color:var(--orange)}
-.hero .quick{color:var(--ink)}
-@media (min-width:1200px){
-  .wrap{width:min(1280px,100% - 96px)}
+@media (min-width:1500px){
+  .wrap{width:min(1320px,100% - 120px)}
   body{font-size:18px}
-  .hero .wrap{grid-template-columns:1.2fr .8fr}
-  .hero .lead{font-size:1.28rem;max-width:50ch}
-  .tickets{grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}
-  .ticket{grid-template-columns:1fr;grid-template-rows:1fr auto}
-  .ticket::before,.ticket::after{display:none}
-  .t-stub{border-radius:0 0 var(--radius) var(--radius);border-left:0;border-top:2px dashed rgba(232,210,154,.55);flex-direction:row;flex-wrap:wrap;justify-content:space-between;align-items:center;text-align:left;gap:14px 24px;padding:26px 34px}
-  .t-stub .btn{width:auto;margin:0;flex:none}
-  .t-stub .from{width:100%;margin-bottom:-6px}
-  .inc{grid-template-columns:1fr}
-  .signup .wrap{grid-template-columns:.85fr 1.15fr}
-}
-@media (min-width:1700px){
-  .wrap{width:min(1440px,100% - 160px)}
-  body{font-size:19px}
-}
-@media (max-width:760px){
-  .hero{min-height:0;background:linear-gradient(180deg,rgba(50,6,14,.88) 0%,rgba(94,13,24,.7) 55%,rgba(94,13,24,.55) 100%),url("img/mosquee.jpg") 70% 48%/cover no-repeat}
-}
-
-/* ===== Typographie élégante : Cormorant Garamond + Nunito Sans ===== */
-h1,h2,h3,.q-title,.price,.route,.seq b,.perks b,.cc b,.arch-tag b{letter-spacing:0;font-weight:700}
-h1,h2,h3{line-height:1.05}
-h2{font-size:clamp(2.3rem,4.8vw,3.6rem)}
-h3{font-size:1.55rem}
-.hero h1{font-size:clamp(4.6rem,14vw,10rem);font-weight:700;letter-spacing:-.01em}
-.hero h1 span{font-weight:600}
-.slogan{font-size:1.5rem;font-weight:500}
-.values ul{font-size:1.45rem;font-weight:600}
-.route{font-size:clamp(1.75rem,3.2vw,2.35rem)}
-.price{font-size:clamp(2.7rem,4.4vw,3.4rem);font-weight:700}
-.q-title{font-size:clamp(2rem,3.4vw,2.5rem)}
-.care-list h3{font-size:1.5rem}
-.seq b,.perks b{font-size:1.4rem}
-.cc b{font-size:1.5rem}
-.dua .fr{font-size:1.5rem}
-.arch-tag b{font-size:1.7rem}
-body{font-weight:400}
-.btn,.field label,summary{font-family:var(--sans)}
-.btn{font-weight:700;height:auto;padding:12px 26px;line-height:1.25;text-align:center}
-.nav .btn,.cta-bar .btn{white-space:nowrap}
-.nav .btn{flex:none;padding:0 22px}
-.nav{gap:clamp(16px,2.2vw,30px)}
-.nav a{white-space:nowrap}
-
-/* Menu burger jusqu'aux écrans moyens, pour que rien ne déborde dans l'en-tête */
-@media (max-width:1080px){
-  .burger{display:block}
-  .nav{position:absolute;top:76px;left:0;right:0;background:var(--cream);flex-direction:column;align-items:stretch;gap:0;padding:8px 20px 20px;border-bottom:1px solid rgba(94,13,24,.15);display:none}
-  .nav.open{display:flex}
-  .nav a{padding:14px 4px;border-bottom:1px solid rgba(94,13,24,.08)}
-  .nav .btn{margin-top:12px;border:0;text-align:center;justify-content:center;padding:12px 22px}
-}
-@media (max-width:760px){
-  h2{font-size:clamp(2rem,8.6vw,2.5rem)}
-  .hero h1{font-size:4.3rem;line-height:.9}
-  .hero h1 span{font-size:.62em}
-  .slogan{font-size:1.25rem}
-  .values ul{font-size:1.15rem}
-  .route{font-size:1.65rem}
-  .price{font-size:2.8rem}
-  .nav{top:64px}
-  .cc b{font-size:1.35rem}
 }
 </style>
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
-<div class="bismillah" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-plane" viewBox="0 0 24 24"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></symbol>
@@ -530,6 +399,14 @@ body{font-weight:400}
   <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
   <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
   <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></symbol>
+  <symbol id="i-edit" viewBox="0 0 24 24"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></symbol>
+  <symbol id="i-clip" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 3h6v3H9zM9 12l2 2 4-4M9 18h6"/></symbol>
+  <symbol id="i-kaaba" viewBox="0 0 24 24"><path d="M3 8 12 4l9 4v11l-9 3-9-3zM3 8l9 3 9-3M12 11v11M6 14.5v2M18 14.5v2"/></symbol>
+  <symbol id="i-mosque" viewBox="0 0 24 24"><path d="M12 2c0 2-3 3-3 6a3 3 0 0 0 6 0c0-3-3-4-3-6zM5 22V12M19 22V12M3 22h18M5 9l-1.5 3h3zM19 9l-1.5 3h3zM9 22v-5a3 3 0 0 1 6 0v5"/></symbol>
+  <symbol id="i-sound-off" viewBox="0 0 24 24"><path d="M11 5 6 9H2v6h4l5 4zM22 9l-6 6M16 9l6 6"/></symbol>
+  <symbol id="i-sound-on" viewBox="0 0 24 24"><path d="M11 5 6 9H2v6h4l5 4zM15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></symbol>
 </svg>
 
 <header class="top">
@@ -539,10 +416,11 @@ body{font-weight:400}
     <nav class="nav" id="nav" aria-label="Navigation principale">
       <a href="#offres">Nos offres</a>
       <a href="#accompagnement">Accompagnement</a>
-      <a href="#inscription">Inscription</a>
-      <a href="#apporteurs">Apporteurs d'affaires</a>
+      <a href="#hajj">Le Hajj</a>
+      <a href="#faq">FAQ</a>
+      <a href="#apporteurs">Apporteurs</a>
       <a href="#contact">Contact</a>
-      <a class="btn btn-primary" href="#inscription">S'inscrire au Hajj</a>
+      <a class="btn btn-wine" href="#inscription"><svg class="ic"><use href="#i-calendar"/></svg>Réserver ma place</a>
     </nav>
   </div>
 </header>
@@ -552,131 +430,156 @@ body{font-weight:400}
 <section class="hero" id="accueil">
   <div class="wrap">
     <div class="hero-text">
-      <p class="slogan">Voyagez en toute confiance</p>
-      <h1>Hajj<span>2027</span></h1>
-      <p class="lead">Zawa Travel prépare votre pèlerinage de Dakar à Makkah : vol, visa, hôtels, transport et encadrement religieux. Vous vous concentrez sur l'essentiel, nous gérons le reste.</p>
-      <ul class="hero-facts">
-        <li><svg class="ic"><use href="#i-calendar"/></svg>Départs en mai 2027</li>
-        <li><svg class="ic"><use href="#i-hotel"/></svg>Hôtels à Médine et Makkah</li>
-        <li><svg class="ic"><use href="#i-book"/></svg>Encadrement religieux</li>
+      <p class="eyebrow"><svg class="ic"><use href="#i-mosque"/></svg>Voyage spirituel</p>
+      <h1>Hajj<em>2027</em></h1>
+      <p class="lead">Vivez le pèlerinage en toute sérénité avec un accompagnement complet de Dakar à Makkah.</p>
+      <ul class="chips">
+        <li><svg class="ic"><use href="#i-plane"/></svg>Vol<br>depuis Dakar</li>
+        <li><svg class="ic"><use href="#i-hotel"/></svg>Hôtels<br>sélectionnés</li>
+        <li><svg class="ic"><use href="#i-users"/></svg>Encadrement<br>religieux</li>
       </ul>
+      <div class="hero-cta">
+        <a class="btn btn-gold" href="#inscription">Réserver ma place<svg class="ic"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-line" href="https://wa.me/966542917489?text=Bonjour%20Zawa%20Travel%2C%20je%20souhaite%20parler%20%C3%A0%20un%20conseiller%20pour%20le%20Hajj%202027." target="_blank" rel="noopener"><svg class="ic"><use href="#i-chat"/></svg>Parler à un conseiller</a>
+      </div>
     </div>
-    <form class="form-card quick" id="form-rapide" data-type="inscription" novalidate>
-      <span class="q-badge">Inscriptions ouvertes · Places limitées</span>
-      <p class="q-title">Réservez votre place</p>
-      <p class="q-sub">Trois champs, une minute. Un conseiller vous rappelle pour confirmer votre offre.</p>
-      <div class="field"><label for="h-nom">Nom complet <i>*</i></label><input id="h-nom" name="nom" autocomplete="name" required><span class="err" data-for="nom"></span></div>
-      <div class="field"><label for="h-tel">Téléphone / WhatsApp <i>*</i></label><input id="h-tel" name="telephone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+221 77 000 00 00" required><span class="err" data-for="telephone"></span></div>
-      <div class="field"><label for="h-offre">Offre souhaitée <i>*</i></label>
-        <select id="h-offre" name="offre" required>
-          <option value="">Choisir une offre</option>
-          <option>Offre spéciale – 5.350.000 FCFA (3 au 28 mai 2027)</option>
-          <option>Pack amélioré – 7.250.000 FCFA (5 au 22 mai 2027)</option>
-          <option>Pack amélioré avec escale Dubaï (5 jours)</option>
-          <option>Je souhaite être conseillé</option>
-        </select><span class="err" data-for="offre"></span></div>
-      <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <label class="consent"><input type="checkbox" name="consent" required> J'accepte d'être contacté par Zawa Travel au sujet de mon inscription.</label>
-      <span class="err" data-for="consent" style="display:block;margin:-12px 0 14px"></span>
-      <button class="btn btn-primary" type="submit">Réserver ma place</button>
-      <div class="status" role="status" aria-live="polite"></div>
-      <a class="q-more" href="#offres">Voir le détail des offres</a>
-    </form>
+    <div class="hero-img">
+      <img src="img/hero-couple.jpg" alt="Deux pèlerins de Zawa Travel devant les tours de Makkah, de nuit" width="608" height="1080" fetchpriority="high">
+    </div>
   </div>
+  <div class="hero-curve" aria-hidden="true"></div>
 </section>
-
-<div class="values" aria-label="Nos valeurs">
-  <ul><li>Spiritualité</li><li>Sérénité</li><li>Accompagnement</li></ul>
-</div>
 
 <section class="section offers" id="offres">
   <div class="wrap">
-    <h2>Deux formules pour le Hajj 2027</h2>
-    <p class="lead">Choisissez la formule qui correspond à votre budget et à votre confort. Les deux incluent le vol, le visa et l'encadrement.</p>
+    <div class="sec-head reveal">
+      <h2>Deux formules pour le Hajj 2027</h2>
+      <p>Choisissez la formule qui correspond à votre budget et à votre confort. Les deux incluent le vol, le visa et l'encadrement religieux.</p>
+    </div>
 
-    <div class="tickets">
-
-      <article class="ticket" aria-labelledby="t1">
-        <div class="t-main">
-          <div class="t-head"><span class="badge">Offre spéciale</span></div>
-          <h3 class="route" id="t1">Dakar <svg class="ic"><use href="#i-plane"/></svg> Médine <svg class="ic"><use href="#i-plane"/></svg> Makkah</h3>
-          <p class="t-dates"><span>Départ <b>3 mai 2027</b></span><span>Retour <b>28 mai 2027</b></span></p>
+    <div class="cards">
+      <article class="card reveal" aria-labelledby="t1">
+        <div class="ph"><img src="img/offre-essentielle.jpg" alt="Les minarets de la grande mosquée de Makkah, de nuit" width="720" height="1280" loading="lazy"></div>
+        <div class="body">
+          <span class="tag">Offre spéciale</span>
+          <h3 id="t1">Formule Essentielle</h3>
+          <p class="price"><b>5.350.000</b><span>FCFA</span></p>
+          <p class="dates"><span><svg class="ic"><use href="#i-calendar"/></svg>Départ <b>3 mai 2027</b></span><span><svg class="ic"><use href="#i-calendar"/></svg>Retour <b>28 mai 2027</b></span></p>
           <ul class="inc">
-            <li><svg class="ic"><use href="#i-visa"/></svg><span>Visa</span></li>
-            <li><svg class="ic"><use href="#i-plane"/></svg><span>Billet d'avion aller-retour</span></li>
-            <li><svg class="ic"><use href="#i-bus"/></svg><span>Transport interne en bus VIP</span></li>
-            <li><svg class="ic"><use href="#i-hotel"/></svg><span>Hôtel à Médine : Mövenpick<small>Restauration complète</small></span></li>
-            <li><svg class="ic"><use href="#i-hotel"/></svg><span>Hôtel à Makkah : Jawharat Hatim 3<small>Pension complète</small></span></li>
-            <li><svg class="ic"><use href="#i-tent"/></svg><span>Tentes à Mina et Arafat</span></li>
-            <li><svg class="ic"><use href="#i-book"/></svg><span>Encadrement religieux</span></li>
+            <li>Visa pour le Hajj</li>
+            <li>Billet d'avion aller-retour (Dakar – Médine – Makkah)</li>
+            <li>Transport interne en bus VIP</li>
+            <li><span>Hôtel à Médine : Mövenpick<small>Restauration complète</small></span></li>
+            <li><span>Hôtel à Makkah : Jawharat Hatim 3<small>Pension complète</small></span></li>
+            <li>Tentes à Mina et Arafat</li>
+            <li>Encadrement religieux</li>
           </ul>
-        </div>
-        <div class="t-stub">
-          <div class="from">Prix par personne</div>
-          <div class="price">5.350.000<span>FCFA</span></div>
-          <div class="seats"><b>13 places</b> disponibles</div>
-          <a class="btn btn-primary" href="#inscription" data-offer="Offre spéciale – 5.350.000 FCFA (3 au 28 mai 2027)">Choisir cette offre</a>
+          <p class="note"><b>13 places</b> disponibles · prix par personne</p>
+          <a class="btn btn-line-wine" href="#inscription" data-offer="Offre spéciale – 5.350.000 FCFA (3 au 28 mai 2027)">Réserver cette formule<svg class="ic"><use href="#i-arrow"/></svg></a>
         </div>
       </article>
 
-      <article class="ticket" aria-labelledby="t2">
-        <div class="t-main">
-          <div class="t-head"><span class="badge alt">Pack amélioré</span></div>
-          <h3 class="route" id="t2">Dakar <svg class="ic"><use href="#i-plane"/></svg> Médine <svg class="ic"><use href="#i-train"/></svg> Makkah</h3>
-          <p class="t-dates"><span>Départ <b>5 mai 2027</b></span><span>Retour <b>22 mai 2027</b></span></p>
+      <article class="card plus reveal" aria-labelledby="t2">
+        <span class="tag"><svg class="ic" style="width:15px;height:15px;vertical-align:-2px;margin-right:4px"><use href="#i-star"/></svg>Confort Plus</span>
+        <div class="ph"><img src="img/offre-amelioree.jpg" alt="Les tours de Makkah illuminées de nuit" width="720" height="1280" loading="lazy"></div>
+        <div class="body">
+          <h3 id="t2" style="margin-top:6px">Formule Améliorée</h3>
+          <p class="price"><b>7.250.000</b><span>FCFA</span></p>
+          <p class="dates"><span><svg class="ic"><use href="#i-calendar"/></svg>Départ <b>5 mai 2027</b></span><span><svg class="ic"><use href="#i-calendar"/></svg>Retour <b>22 mai 2027</b></span></p>
           <ul class="inc">
-            <li><svg class="ic"><use href="#i-plane"/></svg><span>Vol avec Emirates</span></li>
-            <li><svg class="ic"><use href="#i-hotel"/></svg><span>Médine, 5 nuits : Mövenpick 5★<small>Du 5 au 10 mai, pension complète</small></span></li>
-            <li><svg class="ic"><use href="#i-hotel"/></svg><span>Makkah, 11 nuits : Pullman Zamzam 5★<small>Du 10 au 22 mai, demi-pension</small></span></li>
-            <li><svg class="ic"><use href="#i-train"/></svg><span>Médine – Makkah en TGV</span></li>
-            <li><svg class="ic"><use href="#i-bus"/></svg><span>Transport interne en bus VIP</span></li>
-            <li><svg class="ic"><use href="#i-tent"/></svg><span>Tente 4D à Mina et Arafat</span></li>
-            <li><svg class="ic"><use href="#i-file"/></svg><span>Frais de dossier inclus</span></li>
+            <li>Vol avec Emirates</li>
+            <li><span>Médine, 5 nuits : Mövenpick 5★<small>Du 5 au 10 mai, pension complète</small></span></li>
+            <li><span>Makkah, 11 nuits : Pullman Zamzam 5★<small>Du 10 au 22 mai, demi-pension</small></span></li>
+            <li>Médine – Makkah en TGV</li>
+            <li>Transport interne en bus VIP</li>
+            <li>Tente 4D à Mina et Arafat</li>
+            <li>Frais de dossier inclus</li>
           </ul>
-          <p class="opt"><svg class="ic"><use href="#i-plane"/></svg>En option : escale de 5 jours à Dubaï.</p>
-        </div>
-        <div class="t-stub">
-          <div class="from">Prix par personne</div>
-          <div class="price">7.250.000<span>FCFA</span></div>
-          <div class="seats">Frais de dossier <b>inclus</b></div>
-          <a class="btn btn-primary" href="#inscription" data-offer="Pack amélioré – 7.250.000 FCFA (5 au 22 mai 2027)">Choisir cette offre</a>
+          <p class="note">En option : <b>escale de 5 jours à Dubaï</b> · prix par personne</p>
+          <a class="btn btn-wine" href="#inscription" data-offer="Pack amélioré – 7.250.000 FCFA (5 au 22 mai 2027)">Réserver cette formule<svg class="ic"><use href="#i-arrow"/></svg></a>
         </div>
       </article>
-
     </div>
   </div>
 </section>
 
-<section class="section signup" id="inscription">
+<section class="section" id="hajj" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal"><h2>Votre Hajj en 4 étapes</h2></div>
+    <ol class="steps">
+      <li class="reveal"><span class="ico"><svg class="ic"><use href="#i-edit"/></svg></span><div><h3>1. Inscription</h3><p>Remplissez le formulaire et choisissez votre formule.</p></div></li>
+      <li class="reveal"><span class="ico"><svg class="ic"><use href="#i-clip"/></svg></span><div><h3>2. Préparation</h3><p>Nous vous rappelons, vous constituez votre dossier.</p></div></li>
+      <li class="reveal"><span class="ico"><svg class="ic"><use href="#i-plane"/></svg></span><div><h3>3. Voyage</h3><p>Départ depuis Dakar, avec accompagnement complet.</p></div></li>
+      <li class="reveal"><span class="ico"><svg class="ic"><use href="#i-kaaba"/></svg></span><div><h3>4. Pèlerinage</h3><p>Vivez votre Hajj en toute sérénité, guidé par notre équipe.</p></div></li>
+    </ol>
+    <p class="docs-title reveal">Les documents à préparer</p>
+    <ul class="docs reveal">
+      <li><svg class="ic"><use href="#i-visa"/></svg>Passeport en cours de validité</li>
+      <li><svg class="ic"><use href="#i-camera"/></svg>2 photos d'identité</li>
+      <li><svg class="ic"><use href="#i-id"/></svg>Photocopie de la CIN</li>
+      <li><svg class="ic"><use href="#i-vaccine"/></svg>Carnet de vaccination</li>
+      <li><svg class="ic"><use href="#i-cert"/></svg>Certificat d'aptitude</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <div class="why reveal">
+      <h2>Pourquoi choisir Zawa Travel ?</h2>
+      <ul style="display:contents">
+        <li><svg class="ic"><use href="#i-users"/></svg>Une équipe expérimentée</li>
+        <li><svg class="ic"><use href="#i-badge"/></svg>Un accompagnement personnalisé</li>
+        <li><svg class="ic"><use href="#i-hotel"/></svg>Des hôtels de qualité</li>
+        <li><svg class="ic"><use href="#i-handshake"/></svg>Un suivi rassurant du départ au retour</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section team" id="accompagnement">
+  <div class="wrap">
+    <div class="team-ph reveal">
+      <img src="img/equipe.jpg" alt="Deux membres de l'équipe Zawa Travel en gilet, devant les tours de Makkah" width="720" height="1280" loading="lazy">
+    </div>
+    <div>
+      <h2 class="reveal">Une équipe à vos côtés, du départ au retour</h2>
+      <p class="lead reveal">Des conseillers et des guides vous accompagnent à chaque étape, à Dakar comme à Médine et à Makkah, pour que vous puissiez vous concentrer sur l'essentiel.</p>
+      <ul class="care-list">
+        <li class="reveal"><span class="ico"><svg class="ic"><use href="#i-book"/></svg></span><div><h3>Encadrement religieux</h3><p>Des guides à vos côtés pour vivre chaque étape du Hajj dans la sérénité.</p></div></li>
+        <li class="reveal"><span class="ico"><svg class="ic"><use href="#i-file"/></svg></span><div><h3>Démarches administratives</h3><p>Visa, billet d'avion et réservations : nous nous en occupons une fois votre dossier complet.</p></div></li>
+        <li class="reveal"><span class="ico"><svg class="ic"><use href="#i-phone"/></svg></span><div><h3>Une équipe joignable</h3><p>Des numéros au Sénégal, en Arabie saoudite et au Maroc pour poser vos questions.</p></div></li>
+      </ul>
+      <a class="btn btn-wine" href="https://wa.me/966542917489?text=Bonjour%20Zawa%20Travel%2C%20je%20souhaite%20des%20informations%20sur%20le%20Hajj%202027." target="_blank" rel="noopener"><svg class="ic"><use href="#i-chat"/></svg>Parler à un conseiller</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2>Le voyage en images</h2>
+      <p>Des moments partagés avec nos pèlerins, du départ à Médine.</p>
+    </div>
+    <div class="reel reveal">
+      <figure><video src="img/voyage-1.mp4" poster="img/voyage-1.jpg" muted loop playsinline preload="metadata" aria-label="Pèlerins devant une mosquée de Médine"></video><button class="mute" type="button" aria-label="Activer le son"><svg class="ic"><use href="#i-sound-off"/></svg></button><figcaption>Médine</figcaption></figure>
+      <figure><video src="img/voyage-2.mp4" poster="img/voyage-2.jpg" muted loop playsinline preload="metadata" aria-label="Pèlerins en gilet Zawa Travel à l'aéroport"></video><button class="mute" type="button" aria-label="Activer le son"><svg class="ic"><use href="#i-sound-off"/></svg></button><figcaption>Le départ</figcaption></figure>
+      <figure><video src="img/voyage-3.mp4" poster="img/voyage-3.jpg" muted loop playsinline preload="metadata" aria-label="Pèlerins marchant au coucher du soleil"></video><button class="mute" type="button" aria-label="Activer le son"><svg class="ic"><use href="#i-sound-off"/></svg></button><figcaption>Au fil du voyage</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="inscription">
   <div class="wrap">
     <div>
-      <h2>Réservez votre place pour le Hajj 2027</h2>
-      <p class="lead">Remplissez le formulaire : un conseiller Zawa Travel vous rappelle pour confirmer votre offre et vous expliquer la suite.</p>
-    <div class="arch">
-      <div class="star-spin" aria-hidden="true"><svg viewBox="0 0 200 200"><polygon points="50,50 150,50 150,150 50,150"/><polygon points="100,29 171,100 100,171 29,100"/><circle cx="100" cy="100" r="62"/><circle cx="100" cy="100" r="30"/><circle cx="100" cy="100" r="96"/></svg></div>
-      <img src="img/kaaba-place.jpg" alt="La Kaaba à Makkah entourée de pèlerins en ihram" width="1024" height="576" loading="lazy">
-      <div class="arch-tag"><b>Inscriptions ouvertes</b>Places limitées</div>
+      <p class="eyebrow"><svg class="ic"><use href="#i-calendar"/></svg>Inscriptions ouvertes</p>
+      <h2>Réservez votre place dès maintenant</h2>
+      <p class="sub">Places limitées. Un conseiller vous rappelle pour confirmer votre offre.</p>
     </div>
-      <div class="recap">
-        <h3>À savoir</h3>
-        <ul>
-          <li>Offre spéciale : 5.350.000 FCFA, du 3 au 28 mai 2027</li>
-          <li>Pack amélioré : 7.250.000 FCFA, du 5 au 22 mai 2027</li>
-          <li>Un conseiller vous rappelle pour confirmer votre offre</li>
-        </ul>
-      </div>
-    </div>
-
-    <form class="form-card" id="form-inscription" data-type="inscription" novalidate>
-      <div class="grid2">
-        <div class="field"><label for="i-nom">Nom complet <i>*</i></label><input id="i-nom" name="nom" autocomplete="name" required><span class="err" data-for="nom"></span></div>
+    <form class="bandform" id="form-inscription" data-type="inscription" novalidate>
+      <div class="row">
+        <div class="field"><label for="i-nom">Nom complet <i>*</i></label><input id="i-nom" name="nom" autocomplete="name" placeholder="Votre nom et prénom" required><span class="err" data-for="nom"></span></div>
         <div class="field"><label for="i-tel">Téléphone / WhatsApp <i>*</i></label><input id="i-tel" name="telephone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+221 77 000 00 00" required><span class="err" data-for="telephone"></span></div>
-      </div>
-      <div class="grid2">
-        <div class="field"><label for="i-mail">E-mail</label><input id="i-mail" name="email" type="email" autocomplete="email"><span class="err" data-for="email"></span></div>
-        <div class="field"><label for="i-ville">Ville de résidence</label><input id="i-ville" name="ville" autocomplete="address-level2" placeholder="Dakar, Thiès, Touba..."></div>
-      </div>
-      <div class="grid2">
         <div class="field"><label for="i-offre">Offre souhaitée <i>*</i></label>
           <select id="i-offre" name="offre" required>
             <option value="">Choisir une offre</option>
@@ -685,122 +588,89 @@ body{font-weight:400}
             <option>Pack amélioré avec escale Dubaï (5 jours)</option>
             <option>Je souhaite être conseillé</option>
           </select><span class="err" data-for="offre"></span></div>
-        <div class="field"><label for="i-pers">Nombre de personnes</label>
-          <select id="i-pers" name="personnes"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></div>
       </div>
-      <div class="field"><label for="i-msg">Message (facultatif)</label><textarea id="i-msg" name="message" placeholder="Une question, une demande particulière ?"></textarea></div>
+      <details class="more">
+        <summary>Ajouter des précisions (facultatif)</summary>
+        <div class="grid">
+          <div class="field"><label for="i-mail">E-mail</label><input id="i-mail" name="email" type="email" autocomplete="email"><span class="err" data-for="email"></span></div>
+          <div class="field"><label for="i-ville">Ville de résidence</label><input id="i-ville" name="ville" autocomplete="address-level2" placeholder="Dakar, Thiès, Touba..."></div>
+          <div class="field"><label for="i-pers">Nombre de personnes</label>
+            <select id="i-pers" name="personnes"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></div>
+          <div class="field full"><label for="i-msg">Message</label><textarea id="i-msg" name="message" placeholder="Une question, une demande particulière ?"></textarea></div>
+        </div>
+      </details>
       <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
       <label class="consent"><input type="checkbox" name="consent" required> J'accepte d'être contacté par Zawa Travel au sujet de mon inscription.</label>
-      <span class="err" data-for="consent" style="display:block;margin:-12px 0 14px"></span>
-      <button class="btn btn-primary" type="submit">Envoyer ma demande d'inscription</button>
+      <span class="err" data-for="consent" style="display:block;margin:-8px 0 14px"></span>
+      <button class="btn btn-gold" type="submit">Réserver ma place<svg class="ic"><use href="#i-arrow"/></svg></button>
       <div class="status" role="status" aria-live="polite"></div>
     </form>
   </div>
 </section>
 
-<section class="section care" id="accompagnement">
+<section class="section partners" id="apporteurs">
   <div class="wrap">
-    <div class="photo-stack">
-      <img class="big" src="img/kaaba-priere.jpg" alt="Pèlerins en prière contre la Kaaba" width="960" height="1280" loading="lazy">
-      <img class="small" src="img/pelerins-aeroport.jpg" alt="Pèlerins sénégalais à l'aéroport avant le départ" width="750" height="409" loading="lazy">
-    </div>
-    <div>
-      <h2>Un accompagnement du départ au retour</h2>
-      <ul class="care-list">
-        <li><span class="ico"><svg class="ic"><use href="#i-book"/></svg></span><div><h3>Encadrement religieux</h3><p>Des guides à vos côtés pour vivre chaque étape du Hajj dans la sérénité.</p></div></li>
-        <li><span class="ico"><svg class="ic"><use href="#i-file"/></svg></span><div><h3>Démarches administratives</h3><p>Visa, billet d'avion et réservations : nous nous en occupons une fois votre dossier complet.</p></div></li>
-        <li><span class="ico"><svg class="ic"><use href="#i-bus"/></svg></span><div><h3>Confort sur place</h3><p>Bus VIP, hôtels à Médine et à Makkah, tentes à Mina et à Arafat.</p></div></li>
-        <li><span class="ico"><svg class="ic"><use href="#i-phone"/></svg></span><div><h3>Une équipe joignable</h3><p>Des numéros au Sénégal, en Arabie saoudite et au Maroc pour poser vos questions.</p></div></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section class="section steps-sec" id="dossier">
-  <div class="wrap">
-    <div>
-      <h2>Les documents à fournir</h2>
-      <ul class="docs">
-        <li><svg class="ic"><use href="#i-visa"/></svg>Passeport en cours de validité</li>
-        <li><svg class="ic"><use href="#i-camera"/></svg>2 photos d'identité</li>
-        <li><svg class="ic"><use href="#i-id"/></svg>Photocopie de la CIN</li>
-        <li><svg class="ic"><use href="#i-vaccine"/></svg>Carnet de vaccination</li>
-        <li><svg class="ic"><use href="#i-cert"/></svg>Certificat d'aptitude</li>
-      </ul>
-    </div>
-    <div>
-      <h2>Comment réserver votre place</h2>
-      <ol class="seq">
-        <li><b>Remplissez le formulaire</b><span>Choisissez votre offre et indiquez vos coordonnées.</span></li>
-        <li><b>Nous vous rappelons</b><span>Un conseiller confirme avec vous l'offre et la disponibilité.</span></li>
-        <li><b>Constituez votre dossier</b><span>Rassemblez les cinq documents ci-contre.</span></li>
-        <li><b>Préparez votre départ</b><span>Nous gérons le visa, le voyage et vous guidons jusqu'au jour J.</span></li>
-      </ol>
+    <div class="panel">
+      <div>
+        <h2>Devenez apporteur d'affaires</h2>
+        <p class="lead">Vous accompagnez des familles, une association, une communauté ou une agence ? Présentez vos clients à Zawa Travel pour le Hajj 2027 et collaborons ensemble.</p>
+        <ul class="perks">
+          <li><span class="ico"><svg class="ic"><use href="#i-handshake"/></svg></span><div><b>Une collaboration formalisée</b><span>Les conditions et la commission sont définies avec vous, par écrit.</span></div></li>
+          <li><span class="ico"><svg class="ic"><use href="#i-badge"/></svg></span><div><b>Une offre claire à présenter</b><span>Deux formules, des prix annoncés et un programme détaillé pour rassurer vos clients.</span></div></li>
+          <li><span class="ico"><svg class="ic"><use href="#i-users"/></svg></span><div><b>Un échange direct avec l'équipe</b><span>Nous prenons en charge l'inscription et le suivi de chaque client que vous nous confiez.</span></div></li>
+        </ul>
+        <a class="btn btn-gold" href="https://wa.me/966542917489?text=Bonjour%2C%20je%20souhaite%20devenir%20apporteur%20d%27affaires%20pour%20Zawa%20Travel." target="_blank" rel="noopener"><svg class="ic"><use href="#i-chat"/></svg>En parler sur WhatsApp</a>
+      </div>
+      <form class="formbox" id="form-apporteur" data-type="apporteur" novalidate>
+        <h3>Proposer une collaboration</h3>
+        <div class="grid2">
+          <div class="field"><label for="a-nom">Nom complet <i>*</i></label><input id="a-nom" name="nom" autocomplete="name" required><span class="err" data-for="nom"></span></div>
+          <div class="field"><label for="a-tel">Téléphone / WhatsApp <i>*</i></label><input id="a-tel" name="telephone" type="tel" autocomplete="tel" inputmode="tel" required><span class="err" data-for="telephone"></span></div>
+        </div>
+        <div class="grid2" style="margin-top:14px">
+          <div class="field"><label for="a-mail">E-mail</label><input id="a-mail" name="email" type="email" autocomplete="email"><span class="err" data-for="email"></span></div>
+          <div class="field"><label for="a-ville">Ville / Pays</label><input id="a-ville" name="ville" placeholder="Dakar, Sénégal"></div>
+        </div>
+        <div class="grid2" style="margin-top:14px">
+          <div class="field"><label for="a-profil">Vous êtes <i>*</i></label>
+            <select id="a-profil" name="profil" required>
+              <option value="">Choisir un profil</option>
+              <option>Agence de voyage</option>
+              <option>Guide religieux / Imam</option>
+              <option>Association ou groupement</option>
+              <option>Particulier avec un réseau</option>
+              <option>Autre</option>
+            </select><span class="err" data-for="profil"></span></div>
+          <div class="field"><label for="a-reseau">Clients potentiels</label>
+            <select id="a-reseau" name="reseau"><option value="">Je ne sais pas encore</option><option>1 à 5</option><option>6 à 15</option><option>16 à 30</option><option>Plus de 30</option></select></div>
+        </div>
+        <div class="field" style="margin-top:14px"><label for="a-msg">Parlez-nous de votre activité</label><textarea id="a-msg" name="message" placeholder="Qui accompagnez-vous ? Comment souhaitez-vous collaborer ?"></textarea></div>
+        <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label class="consent"><input type="checkbox" name="consent" required> J'accepte d'être contacté par Zawa Travel pour formaliser une collaboration.</label>
+        <span class="err" data-for="consent" style="display:block;margin:-8px 0 14px"></span>
+        <button class="btn btn-wine" type="submit">Envoyer ma proposition</button>
+        <div class="status" role="status" aria-live="polite"></div>
+      </form>
     </div>
   </div>
 </section>
 
 <section class="dua" aria-label="La Talbiya">
   <div class="wrap">
+    <div class="orn" aria-hidden="true"></div>
     <p class="ar reveal" lang="ar" dir="rtl">لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ</p>
     <p class="fr reveal">Me voici, ô Allah, me voici.</p>
   </div>
 </section>
 
-<section class="section partners" id="apporteurs">
+<section class="section faq" id="faq" style="padding-top:clamp(20px,3vw,40px)">
   <div class="wrap">
-    <div>
-      <h2>Devenez apporteur d'affaires</h2>
-      <p class="lead">Vous accompagnez des familles, une association, une communauté ou une agence ? Présentez vos clients à Zawa Travel pour le Hajj 2027 et collaborons ensemble.</p>
-      <ul class="perks">
-        <li><span class="ico"><svg class="ic"><use href="#i-handshake"/></svg></span><div><b>Une collaboration formalisée</b><span>Les conditions et la commission sont définies avec vous, par écrit.</span></div></li>
-        <li><span class="ico"><svg class="ic"><use href="#i-badge"/></svg></span><div><b>Une offre claire à présenter</b><span>Deux formules, des prix annoncés et un programme détaillé pour rassurer vos clients.</span></div></li>
-        <li><span class="ico"><svg class="ic"><use href="#i-users"/></svg></span><div><b>Un échange direct avec l'équipe</b><span>Nous prenons en charge l'inscription et le suivi de chaque client que vous nous confiez.</span></div></li>
-      </ul>
-      <a class="btn btn-light" href="https://wa.me/966542917489?text=Bonjour%2C%20je%20souhaite%20devenir%20apporteur%20d%27affaires%20pour%20Zawa%20Travel." target="_blank" rel="noopener"><svg class="ic"><use href="#i-chat"/></svg>En parler sur WhatsApp</a>
-    </div>
-
-    <form class="form-card" id="form-apporteur" data-type="apporteur" novalidate style="color:var(--ink)">
-      <h3 style="margin-bottom:20px">Proposer une collaboration</h3>
-      <div class="grid2">
-        <div class="field"><label for="a-nom">Nom complet <i>*</i></label><input id="a-nom" name="nom" autocomplete="name" required><span class="err" data-for="nom"></span></div>
-        <div class="field"><label for="a-tel">Téléphone / WhatsApp <i>*</i></label><input id="a-tel" name="telephone" type="tel" autocomplete="tel" inputmode="tel" required><span class="err" data-for="telephone"></span></div>
-      </div>
-      <div class="grid2">
-        <div class="field"><label for="a-mail">E-mail</label><input id="a-mail" name="email" type="email" autocomplete="email"><span class="err" data-for="email"></span></div>
-        <div class="field"><label for="a-ville">Ville / Pays</label><input id="a-ville" name="ville" placeholder="Dakar, Sénégal"></div>
-      </div>
-      <div class="grid2">
-        <div class="field"><label for="a-profil">Vous êtes <i>*</i></label>
-          <select id="a-profil" name="profil" required>
-            <option value="">Choisir un profil</option>
-            <option>Agence de voyage</option>
-            <option>Guide religieux / Imam</option>
-            <option>Association ou groupement</option>
-            <option>Particulier avec un réseau</option>
-            <option>Autre</option>
-          </select><span class="err" data-for="profil"></span></div>
-        <div class="field"><label for="a-reseau">Clients potentiels</label>
-          <select id="a-reseau" name="reseau"><option value="">Je ne sais pas encore</option><option>1 à 5</option><option>6 à 15</option><option>16 à 30</option><option>Plus de 30</option></select></div>
-      </div>
-      <div class="field"><label for="a-msg">Parlez-nous de votre activité</label><textarea id="a-msg" name="message" placeholder="Qui accompagnez-vous ? Comment souhaitez-vous collaborer ?"></textarea></div>
-      <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <label class="consent"><input type="checkbox" name="consent" required> J'accepte d'être contacté par Zawa Travel pour formaliser une collaboration.</label>
-      <span class="err" data-for="consent" style="display:block;margin:-12px 0 14px"></span>
-      <button class="btn btn-primary" type="submit">Envoyer ma proposition</button>
-      <div class="status" role="status" aria-live="polite"></div>
-    </form>
-  </div>
-</section>
-
-<section class="section faq" id="faq">
-  <div class="wrap">
-    <h2>Vos questions sur le Hajj 2027</h2>
-    <div>
-      <details><summary>Quelle est la différence entre les deux formules ?</summary><p>L'offre spéciale (5.350.000 FCFA) comprend le visa, le vol, le bus VIP, un hôtel à Médine et un hôtel à Makkah en pension complète. Le Pack amélioré (7.250.000 FCFA) ajoute un vol Emirates, des hôtels 5★, le TGV entre Médine et Makkah, une tente 4D et les frais de dossier.</p></details>
+    <div class="sec-head reveal"><h2>Vos questions sur le Hajj 2027</h2></div>
+    <div class="list">
+      <details><summary>Quelle est la différence entre les deux formules ?</summary><p>La Formule Essentielle (5.350.000 FCFA) comprend le visa, le vol, le bus VIP, un hôtel à Médine et un hôtel à Makkah en pension complète. La Formule Améliorée (7.250.000 FCFA) ajoute un vol Emirates, des hôtels 5★, le TGV entre Médine et Makkah, une tente 4D et les frais de dossier.</p></details>
       <details><summary>Quels documents dois-je préparer ?</summary><p>Un passeport en cours de validité, deux photos d'identité, une photocopie de la CIN, le carnet de vaccination et un certificat d'aptitude.</p></details>
       <details><summary>Comment réserver ma place ?</summary><p>Remplissez le formulaire d'inscription. Un conseiller vous rappelle pour confirmer l'offre et la disponibilité, puis vous explique comment constituer votre dossier.</p></details>
-      <details><summary>Puis-je m'inscrire avec mon conjoint ou ma famille ?</summary><p>Oui. Indiquez le nombre de personnes dans le formulaire et précisez votre situation dans le message. Nous vous recontactons pour organiser le voyage ensemble.</p></details>
+      <details><summary>Puis-je m'inscrire avec mon conjoint ou ma famille ?</summary><p>Oui. Indiquez le nombre de personnes dans le formulaire (rubrique « Ajouter des précisions ») et décrivez votre situation dans le message. Nous vous recontactons pour organiser le voyage ensemble.</p></details>
       <details><summary>Je veux vous recommander des clients, comment faire ?</summary><p>Rendez-vous dans la rubrique « Apporteurs d'affaires » et remplissez le formulaire. Nous vous contactons pour définir les conditions de la collaboration.</p></details>
     </div>
   </div>
@@ -808,27 +678,27 @@ body{font-weight:400}
 
 <section class="section contact" id="contact" style="padding-top:0">
   <div class="wrap">
-    <h2>Une question ? Contactez-nous</h2>
-    <div class="contact-grid">
-      <a class="cc" href="tel:+221772278683"><svg class="ic"><use href="#i-phone"/></svg><small>Sénégal</small><b>+221 77 227 86 83</b></a>
-      <a class="cc" href="https://wa.me/966542917489" target="_blank" rel="noopener"><svg class="ic"><use href="#i-chat"/></svg><small>Arabie saoudite (WhatsApp)</small><b>+966 54 291 74 89</b></a>
-      <a class="cc" href="tel:+212648767827"><svg class="ic"><use href="#i-phone"/></svg><small>Maroc</small><b>+212 6 48 76 7827</b></a>
+    <div class="sec-head reveal"><h2>Une question ? Contactez&#8209;nous</h2></div>
+    <div class="cgrid">
+      <a class="cc reveal" href="tel:+221772278683"><svg class="ic"><use href="#i-phone"/></svg><small>Sénégal</small><b>+221 77 227 86 83</b></a>
+      <a class="cc reveal" href="https://wa.me/966542917489" target="_blank" rel="noopener"><svg class="ic"><use href="#i-chat"/></svg><small>Arabie saoudite (WhatsApp)</small><b>+966 54 291 74 89</b></a>
+      <a class="cc reveal" href="tel:+212648767827"><svg class="ic"><use href="#i-phone"/></svg><small>Maroc</small><b>+212 6 48 76 7827</b></a>
     </div>
-    <form class="form-card" id="form-contact" data-type="contact" novalidate>
+    <form class="formbox" id="form-contact" data-type="contact" novalidate>
       <div class="grid2">
         <div class="field"><label for="c-nom">Nom complet <i>*</i></label><input id="c-nom" name="nom" autocomplete="name" required><span class="err" data-for="nom"></span></div>
         <div class="field"><label for="c-tel">Téléphone / WhatsApp <i>*</i></label><input id="c-tel" name="telephone" type="tel" autocomplete="tel" inputmode="tel" required><span class="err" data-for="telephone"></span></div>
       </div>
-      <div class="grid2">
+      <div class="grid2" style="margin-top:14px">
         <div class="field"><label for="c-mail">E-mail</label><input id="c-mail" name="email" type="email" autocomplete="email"><span class="err" data-for="email"></span></div>
         <div class="field"><label for="c-sujet">Sujet</label>
           <select id="c-sujet" name="sujet"><option>Informations sur le Hajj 2027</option><option>Collaboration / apporteur d'affaires</option><option>Autre demande</option></select></div>
       </div>
-      <div class="field"><label for="c-msg">Votre message <i>*</i></label><textarea id="c-msg" name="message" required></textarea><span class="err" data-for="message"></span></div>
+      <div class="field" style="margin-top:14px"><label for="c-msg">Votre message <i>*</i></label><textarea id="c-msg" name="message" required></textarea><span class="err" data-for="message"></span></div>
       <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
       <label class="consent"><input type="checkbox" name="consent" required> J'accepte d'être recontacté par Zawa Travel.</label>
-      <span class="err" data-for="consent" style="display:block;margin:-12px 0 14px"></span>
-      <button class="btn btn-primary" type="submit">Envoyer le message</button>
+      <span class="err" data-for="consent" style="display:block;margin:-8px 0 14px"></span>
+      <button class="btn btn-wine" type="submit">Envoyer le message</button>
       <div class="status" role="status" aria-live="polite"></div>
     </form>
   </div>
@@ -842,12 +712,13 @@ body{font-weight:400}
     <nav aria-label="Pied de page">
       <a href="#offres">Nos offres</a><a href="#inscription">Inscription</a><a href="#apporteurs">Apporteurs d'affaires</a><a href="#faq">Questions fréquentes</a><a href="#contact">Contact</a>
     </nav>
+    <p class="partner-note">Zawa Travel organise le Hajj en partenariat avec une agence agréée.</p>
     <p class="copy">© <span id="yr">2026</span> Zawa Travel. Voyagez en toute confiance.</p>
   </div>
 </footer>
 
 <div class="cta-bar" id="ctabar">
-  <a class="btn btn-primary" href="#inscription">Réserver ma place</a>
+  <a class="btn btn-wine" href="#inscription">Réserver ma place</a>
   <a class="cta-wa" href="https://wa.me/966542917489?text=Bonjour%20Zawa%20Travel%2C%20je%20souhaite%20des%20informations%20sur%20le%20Hajj%202027." target="_blank" rel="noopener" aria-label="Écrire sur WhatsApp"><svg class="ic"><use href="#i-chat"/></svg></a>
 </div>
 
@@ -865,10 +736,8 @@ document.getElementById("yr").textContent = new Date().getFullYear();
 
 /* Apparition douce au défilement */
 (function(){
-  const els = document.querySelectorAll(".section h2, .section .lead, .ticket, .care-list li, .photo-stack, .docs li, .seq li, .perks li, .cc, .form-card, .faq details, .signup .recap");
-  els.forEach(el => el.classList.add("reveal"));
   const groups = new Map();
-  els.forEach(el => { const p = el.parentElement; const n = groups.get(p) || 0; el.style.transitionDelay = Math.min(n, 5) * 80 + "ms"; groups.set(p, n + 1); });
+  document.querySelectorAll(".reveal").forEach(el => { const p = el.parentElement; const n = groups.get(p) || 0; el.style.transitionDelay = Math.min(n, 4) * 70 + "ms"; groups.set(p, n + 1); });
   const all = document.querySelectorAll(".reveal");
   if (!("IntersectionObserver" in window)) { all.forEach(el => el.classList.add("in")); return; }
   const io = new IntersectionObserver((entries) => entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: .12, rootMargin: "0px 0px -40px 0px" });
@@ -900,7 +769,7 @@ document.querySelectorAll("[data-offer]").forEach(btn => btn.addEventListener("c
     es.forEach(e => { e.isIntersecting ? seen.add(e.target) : seen.delete(e.target); });
     bar.classList.toggle("show", seen.size === 0);
   }, { threshold: .05 });
-  document.querySelectorAll(".form-card").forEach(f => io.observe(f));
+  document.querySelectorAll(".bandform, .formbox").forEach(f => io.observe(f));
 })();
 
 /* Formulaires */
@@ -945,7 +814,7 @@ document.querySelectorAll("form[data-type]").forEach(form => {
     const data = { type: form.dataset.type };
     new FormData(form).forEach((v, k) => { data[k] = v; });
     data.source = "Site web";
-    const label = btn.textContent;
+    const label = btn.innerHTML;
     btn.disabled = true; btn.textContent = "Envoi en cours…";
     try {
       if (!FORM_ENDPOINT) {
@@ -962,10 +831,29 @@ document.querySelectorAll("form[data-type]").forEach(form => {
       status.className = "status ko";
       status.innerHTML = "L'envoi a échoué. Vérifiez votre connexion et réessayez, ou écrivez-nous directement sur <a href='https://wa.me/" + WHATSAPP_NUMBER + "' target='_blank' rel='noopener'>WhatsApp</a>.";
     } finally {
-      btn.disabled = false; btn.textContent = label;
+      btn.disabled = false; btn.innerHTML = label;
     }
   });
 });
+
+/* Vidéos : lecture au défilement, son à la demande */
+(function(){
+  const vids = document.querySelectorAll(".reel video");
+  if (!vids.length) return;
+  const io = "IntersectionObserver" in window ? new IntersectionObserver(es => es.forEach(e => {
+    const v = e.target;
+    if (e.isIntersecting && !matchMedia("(prefers-reduced-motion: reduce)").matches) { const p = v.play(); if (p && p.catch) p.catch(()=>{}); } else v.pause();
+  }), { threshold: .5 }) : null;
+  vids.forEach(v => { if (io) io.observe(v); else v.controls = true; });
+  document.querySelectorAll(".reel .mute").forEach(b => b.addEventListener("click", () => {
+    const v = b.parentElement.querySelector("video");
+    v.muted = !v.muted;
+    if (!v.muted) { vids.forEach(o => { if (o !== v) { o.muted = true; const ob = o.parentElement.querySelector(".mute"); ob.innerHTML = '<svg class="ic"><use href="#i-sound-off"/></svg>'; ob.setAttribute("aria-label","Activer le son"); } }); v.play().catch(()=>{}); }
+    b.innerHTML = '<svg class="ic"><use href="#' + (v.muted ? "i-sound-off" : "i-sound-on") + '"/></svg>';
+    b.setAttribute("aria-label", v.muted ? "Activer le son" : "Couper le son");
+  }));
+})();
+
 </script>
 </body>
 </html>

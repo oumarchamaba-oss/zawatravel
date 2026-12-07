@@ -171,8 +171,22 @@ h1,h2,h3,.serif{text-wrap:balance;font-family:var(--serif);font-weight:700;line-
 .care-list h3{font-size:1.4rem;margin-bottom:2px}
 .care-list p{font-size:.95rem;color:var(--muted);line-height:1.45}
 
+
+/* Visages de l'équipe */
+.crew-head{text-align:center;max-width:44rem;margin:0 auto clamp(26px,3.4vw,40px)}
+.crew-head h2{font-size:clamp(2rem,3.8vw,2.9rem)}
+.crew-head p{margin-top:10px;color:var(--muted)}
+.crew{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2.2vw,28px);max-width:980px;margin:0 auto}
+.crew figure{background:#fff;border:1px solid var(--line);border-radius:24px;padding:10px;box-shadow:0 24px 50px -32px rgba(90,15,30,.45);text-align:center}
+.crew img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:16px}
+.crew figcaption{padding:14px 8px 8px}
+.crew b{display:block;font:700 1.6rem/1.1 var(--serif);color:var(--wine)}
+.crew span{display:block;margin-top:4px;font-size:.92rem;font-weight:600;color:var(--muted)}
+.crew .lead-card{border:2px solid var(--gold)}
+@media (max-width:760px){.crew{grid-template-columns:1fr;max-width:340px}}
+
 /* Vidéos */
-.reel{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,2vw,26px);max-width:980px;margin:0 auto}
+.reel{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(12px,1.6vw,22px);max-width:1160px;margin:0 auto}
 .reel figure{position:relative;border-radius:24px;overflow:hidden;background:var(--wine-d);aspect-ratio:9/16;box-shadow:0 24px 50px -28px rgba(90,15,30,.6);border:3px solid #fff;outline:1.5px solid var(--gold)}
 .reel video{width:100%;height:100%;object-fit:cover}
 .reel figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 12px;color:#fff;font-weight:700;font-size:.9rem;background:linear-gradient(0deg,rgba(40,6,14,.85),transparent);pointer-events:none}
@@ -557,11 +571,23 @@ h1,h2,h3,.serif{text-wrap:balance;font-family:var(--serif);font-weight:700;line-
 
 <section class="section" style="padding-top:0">
   <div class="wrap">
+    <div class="crew-head reveal"><h2>Les visages de Zawa Travel</h2><p>Une équipe présente au Sénégal, en Arabie saoudite et au Maroc.</p></div>
+    <ul class="crew">
+      <li class="reveal"><figure class="lead-card"><img src="img/equipe-zahra.jpg" alt="Zahra, responsable de Zawa Travel au Sénégal" width="480" height="600" loading="lazy"><figcaption><b>Zahra</b><span>Responsable, Sénégal</span></figcaption></figure></li>
+      <li class="reveal"><figure><img src="img/equipe-arabie.jpg" alt="Membre de l'équipe Zawa Travel en Arabie saoudite" width="480" height="600" loading="lazy"><figcaption><b>Arabie saoudite</b><span>Équipe sur place</span></figcaption></figure></li>
+      <li class="reveal"><figure><img src="img/equipe-maroc.jpg" alt="Membre de l'équipe Zawa Travel au Maroc" width="480" height="600" loading="lazy"><figcaption><b>Maroc</b><span>Équipe sur place</span></figcaption></figure></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap">
     <div class="sec-head reveal">
       <h2>Le voyage en images</h2>
-      <p>Des moments partagés avec nos pèlerins, du départ à Médine.</p>
+      <p>Des moments partagés avec nos pèlerins, à Makkah et à Médine.</p>
     </div>
     <div class="reel reveal">
+      <figure><video src="img/voyage-0.mp4" poster="img/voyage-0.jpg" muted loop playsinline preload="metadata" aria-label="L'équipe Zawa Travel avec ses pèlerins à Makkah"></video><button class="mute" type="button" aria-label="Activer le son"><svg class="ic"><use href="#i-sound-off"/></svg></button><figcaption>Avec Zawa Travel</figcaption></figure>
       <figure><video src="img/voyage-1.mp4" poster="img/voyage-1.jpg" muted loop playsinline preload="metadata" aria-label="Pèlerins devant une mosquée de Médine"></video><button class="mute" type="button" aria-label="Activer le son"><svg class="ic"><use href="#i-sound-off"/></svg></button><figcaption>Médine</figcaption></figure>
       <figure><video src="img/voyage-2.mp4" poster="img/voyage-2.jpg" muted loop playsinline preload="metadata" aria-label="Pèlerins en gilet Zawa Travel à l'aéroport"></video><button class="mute" type="button" aria-label="Activer le son"><svg class="ic"><use href="#i-sound-off"/></svg></button><figcaption>Le départ</figcaption></figure>
       <figure><video src="img/voyage-3.mp4" poster="img/voyage-3.jpg" muted loop playsinline preload="metadata" aria-label="Pèlerins marchant au coucher du soleil"></video><button class="mute" type="button" aria-label="Activer le son"><svg class="ic"><use href="#i-sound-off"/></svg></button><figcaption>Au fil du voyage</figcaption></figure>
